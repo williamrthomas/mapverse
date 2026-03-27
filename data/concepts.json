@@ -1,0 +1,302 @@
+[
+  {
+    "name": "GeoJSON",
+    "category": "Data Formats",
+    "description": "An open standard format for encoding geographic data structures using JSON. GeoJSON supports the following geometry types: Point, LineString, Polygon, MultiPoint, MultiLineString, MultiPolygon, and GeometryCollection. Features can carry arbitrary properties alongside their geometries. The RFC 7946 standard (2016) defines the coordinate reference system as WGS 84 (EPSG:4326) and right-hand rule for polygon winding. GeoJSON has become the lingua franca of web mapping — virtually every web mapping library, API, and tool reads and writes it natively.",
+    "why_it_matters": "GeoJSON is the primary interchange format for web mapping. Understanding its structure (Feature vs. FeatureCollection, coordinate ordering as [longitude, latitude], geometry types) is prerequisite to working with nearly any geospatial tool. Its JSON nature makes it immediately parseable by any language without special libraries.",
+    "key_tools": ["GeoPandas", "Mapshaper", "GDAL/OGR", "Leaflet", "MapLibre GL JS", "Turf.js"],
+    "learning_resources": [
+      "https://geojson.org",
+      "https://datatracker.ietf.org/doc/html/rfc7946",
+      "https://geojsonlint.com"
+    ],
+    "related_concepts": ["TopoJSON", "Vector Tiles", "FlatGeobuf", "Coordinate Reference Systems", "PMTiles"],
+    "difficulty": "Beginner",
+    "confidence": "High"
+  },
+  {
+    "name": "Web Mercator Projection",
+    "category": "Projections",
+    "description": "The de facto standard map projection used by virtually all web mapping services (Google Maps, OpenStreetMap, Bing, Mapbox), formally defined as EPSG:3857. Web Mercator is a variant of the cylindrical Mercator projection adapted for digital tiles: it uses a spherical Earth model rather than the ellipsoidal model of true Mercator, introducing small errors at high latitudes. The projection maps the world (excluding poles) to a square, making it ideal for the square tile pyramid. Areas are severely distorted at high latitudes — Greenland appears the same size as Africa, which is 14x larger.",
+    "why_it_matters": "Understanding Web Mercator is essential for understanding why web maps look the way they do, why area distortion matters for thematic maps, and how to choose alternative projections for accurate spatial analysis. Most analytical tools (PostGIS, GeoPandas) should NOT use EPSG:3857 for area or distance calculations — use an appropriate equal-area projection instead.",
+    "key_tools": ["QGIS", "GDAL/OGR", "Mapbox GL JS", "MapLibre GL JS", "GeoPandas (pyproj)"],
+    "learning_resources": [
+      "https://epsg.io/3857",
+      "https://www.axismaps.com/guide/map-projections",
+      "https://www.geo.hunter.cuny.edu/~jochen/gtech201/lectures/lec6concepts/map_coordinate_systems/what_is_web_mercator.htm"
+    ],
+    "related_concepts": ["Coordinate Reference Systems", "Tile Pyramid", "Map Generalization", "Progressive Disclosure (zoom-based)"],
+    "difficulty": "Beginner",
+    "confidence": "High"
+  },
+  {
+    "name": "Choropleth Map",
+    "category": "Map Types",
+    "description": "A thematic map type where geographic areas (countries, states, census tracts) are colored according to a statistical variable, with color intensity indicating value magnitude. Effective choropleth design requires careful data classification (quantile, natural breaks, equal interval, or standard deviation methods), appropriate sequential or diverging color schemes, and normalization (mapping rates, not raw counts, to avoid population bias). One of the most common and frequently misused map types in data journalism.",
+    "why_it_matters": "Choropleth maps are the most common form of thematic mapping in data journalism and policy communication. Knowing when NOT to use a choropleth (when raw counts vs. rates are mapped; when geographic area size misleads) is as important as knowing how to make one. Proper color choice (ColorBrewer palettes) and classification method dramatically affect what the map communicates.",
+    "key_tools": ["GeoPandas", "QGIS", "Leaflet (Choropleth plugin)", "MapLibre GL JS", "D3.js", "Kepler.gl", "Observable Plot"],
+    "learning_resources": [
+      "https://colorbrewer2.org",
+      "https://www.axismaps.com/guide/choropleth",
+      "https://observablehq.com/@d3/choropleth"
+    ],
+    "related_concepts": ["Dot Density Maps", "Heat Maps", "Hexbin Aggregation", "Map Generalization"],
+    "difficulty": "Beginner",
+    "confidence": "High"
+  },
+  {
+    "name": "Vector Tiles",
+    "category": "Data Formats",
+    "description": "A technology for delivering map data as small, pre-sliced binary tiles containing raw vector geometry and attributes, rendered client-side using the device's GPU. Unlike raster tiles (pre-rendered PNG/JPEG images), vector tiles contain actual geometry data — coordinates, labels, and feature properties — enabling client-side styling, filtering, and interaction. The Mapbox Vector Tile (MVT) specification uses Protocol Buffers (PBF) encoding and has become the industry standard. Enables features impossible with raster tiles: smooth zoom, label rotation, data-driven styling, and runtime filtering.",
+    "why_it_matters": "Vector tiles represent the fundamental shift in web mapping from server-rendered to client-rendered maps. Understanding vector tiles — how they're generated (tippecanoe), served (TileServer GL), and consumed (MapLibre GL JS) — is essential for building modern production maps. They enable the smooth, GPU-accelerated map experiences users expect from Google Maps and Mapbox.",
+    "key_tools": ["tippecanoe", "TileServer GL", "MapLibre GL JS", "Mapbox GL JS", "Maputnik", "GDAL/OGR"],
+    "learning_resources": [
+      "https://github.com/mapbox/vector-tile-spec",
+      "https://docs.mapbox.com/data/tilesets/guides/vector-tiles-introduction",
+      "https://maplibre.org/maplibre-gl-js/docs"
+    ],
+    "related_concepts": ["Tile Pyramid", "PMTiles", "Map Generalization", "Web Mercator Projection", "GeoJSON"],
+    "difficulty": "Intermediate",
+    "confidence": "High"
+  },
+  {
+    "name": "Tile Pyramid",
+    "category": "Algorithms",
+    "description": "The foundational data structure of web mapping — a multi-scale grid of square tiles organized into zoom levels. At zoom level 0, the entire world fits in a single 256×256px tile. At each subsequent zoom level, tiles double in both dimensions, quadrupling the total tile count. Zoom level z contains 4^z tiles. At zoom 14 (used for city-level maps), there are 268 million tiles. The tile pyramid enables scalable map delivery because servers only serve tiles for the visible viewport, and tiles are highly cacheable.",
+    "why_it_matters": "Understanding the tile pyramid is fundamental to understanding web map performance, data storage costs, and the generalization choices made at each zoom level. The Z/X/Y tile coordinate system is universal across tile providers. Knowing how zoom levels relate to map scale helps in designing appropriate data detail and tile generation strategies.",
+    "key_tools": ["tippecanoe", "TileServer GL", "Mapbox Studio", "GDAL (gdal2tiles)", "MapTiler"],
+    "learning_resources": [
+      "https://www.maptiler.com/google-maps-coordinates-tile-bounds-projection",
+      "https://wiki.openstreetmap.org/wiki/Slippy_map_tilenames",
+      "https://docs.mapbox.com/help/glossary/zoom-level"
+    ],
+    "related_concepts": ["Vector Tiles", "PMTiles", "Web Mercator Projection", "Progressive Disclosure (zoom-based)", "Map Generalization"],
+    "difficulty": "Intermediate",
+    "confidence": "High"
+  },
+  {
+    "name": "Spatial Indexing (R-tree)",
+    "category": "Algorithms",
+    "description": "A family of tree data structures for indexing multi-dimensional spatial data, enabling efficient bounding-box queries, nearest-neighbor searches, and spatial joins. The R-tree (invented by Antonin Guttman in 1984) groups nearby objects into minimum bounding rectangles (MBRs) arranged in a tree hierarchy, allowing pruning of large portions of the data without examining every feature. PostGIS, QGIS, GeoPandas, and Shapely all use R-tree spatial indexes (via libspatialindex or GEOS) for accelerating spatial queries. Alternative indexes include quadtrees, k-d trees, and Uber's H3 hexagonal grid.",
+    "why_it_matters": "Spatial indexes are what make geospatial queries fast. A spatial join without an index against a million-row dataset could take hours; with an R-tree index, it takes seconds. Understanding when and how to create spatial indexes (in PostGIS: CREATE INDEX ON table USING GIST(geom)) is essential for production GIS applications.",
+    "key_tools": ["PostGIS", "GeoPandas (via libspatialindex)", "Shapely STRtree", "QGIS", "SQLite/SpatiaLite"],
+    "learning_resources": [
+      "https://postgis.net/workshops/postgis-intro/indexing.html",
+      "https://shapely.readthedocs.io/en/stable/strtree.html",
+      "https://towardsdatascience.com/spatial-index-r-tree-explained"
+    ],
+    "related_concepts": ["Tile Pyramid", "Hexbin Aggregation", "Douglas-Peucker Simplification"],
+    "difficulty": "Intermediate",
+    "confidence": "High"
+  },
+  {
+    "name": "Geocoding",
+    "category": "Algorithms",
+    "description": "The process of converting a human-readable address or place name into geographic coordinates (latitude/longitude), and the reverse (reverse geocoding): converting coordinates into a human-readable address. Geocoding quality varies significantly by country, data source, and granularity — rooftop accuracy vs. parcel centroid vs. street interpolation vs. city centroid. Key geocoding methods: interpolation-based (estimating position along a street from address range data), reference-based (matching to a curated point database), and machine-learning-based (modern services like Google).",
+    "why_it_matters": "Geocoding is often the first step in any geospatial data pipeline — transforming address columns in spreadsheets into mappable coordinates. Understanding geocoding quality levels, error rates, and the difference between services (Nominatim vs. Google vs. Photon) prevents systematic errors in spatial analysis.",
+    "key_tools": ["Nominatim", "Photon", "Pelias", "GeoPy (Python)", "geopy.geocoders"],
+    "learning_resources": [
+      "https://nominatim.org/release-docs/latest/api/Overview",
+      "https://geopy.readthedocs.io",
+      "https://docs.mapbox.com/api/search/geocoding"
+    ],
+    "related_concepts": ["Coordinate Reference Systems", "GeoJSON", "Spatial Indexing (R-tree)"],
+    "difficulty": "Beginner",
+    "confidence": "High"
+  },
+  {
+    "name": "Isochrone Maps",
+    "category": "Map Types",
+    "description": "Maps showing areas reachable from a point within a given travel time or distance, forming concentric contour polygons around the origin. Isochrone maps (from Greek: isos = equal, khronos = time) are widely used in urban planning (hospital accessibility, transit reach), real estate (commute mapping), and logistics (delivery zone definition). Generated by routing engines (OSRM, Valhalla, OpenRouteService) using travel-time graphs. The polygon boundary represents the farthest reachable points in each direction at the given time threshold.",
+    "why_it_matters": "Isochrone maps answer the fundamental question 'where can I get to in X minutes?' and visualize spatial inequality in access to services (hospitals, parks, supermarkets). They are among the most analytically useful map types for urban analysis and increasingly popular in data journalism.",
+    "key_tools": ["OSRM", "Valhalla", "OpenRouteService", "Mapbox Isochrone API", "QGIS (Network Analysis)", "R (osrm package)"],
+    "learning_resources": [
+      "https://openrouteservice.org/dev/#/api-docs/isochrones",
+      "https://docs.mapbox.com/api/navigation/isochrone",
+      "https://valhalla.github.io/valhalla/api/isochrone/api-reference"
+    ],
+    "related_concepts": ["Spatial Indexing (R-tree)", "Geocoding", "Map Generalization"],
+    "difficulty": "Intermediate",
+    "confidence": "High"
+  },
+  {
+    "name": "PMTiles",
+    "category": "Data Formats",
+    "description": "A single-file archive format for pyramids of map tiles (raster or vector), developed by Protomaps, that enables serverless tile delivery directly from cloud object storage (S3, R2, Azure Blob). PMTiles uses HTTP Range Requests to allow clients to fetch individual tiles from a large archive without a tile server — eliminating the need for TileServer GL or similar infrastructure for static datasets. A PMTiles file can be placed on a CDN and used directly with MapLibre GL JS via the PMTiles JavaScript library.",
+    "why_it_matters": "PMTiles dramatically reduces the infrastructure required to serve a vector tile map. Instead of maintaining a tile server, you can deploy a single .pmtiles file to any cloud storage bucket and serve an entire global basemap for pennies per month. This represents a significant architectural shift for independent developers and small organizations.",
+    "key_tools": ["tippecanoe (generates PMTiles)", "MapLibre GL JS (with pmtiles.js plugin)", "go-pmtiles CLI", "Protomaps"],
+    "learning_resources": [
+      "https://protomaps.com/docs/pmtiles",
+      "https://github.com/protomaps/PMTiles",
+      "https://docs.mapbox.com/data/tilesets/guides/mbtiles-vs-pmtiles"
+    ],
+    "related_concepts": ["Vector Tiles", "Tile Pyramid", "Progressive Disclosure (zoom-based)"],
+    "difficulty": "Intermediate",
+    "confidence": "High"
+  },
+  {
+    "name": "Map Generalization",
+    "category": "Design Principles",
+    "description": "The process of simplifying geographic data for display at smaller scales — reducing detail, selecting important features, and smoothing geometry to remain legible and meaningful at the target scale. Generalization operations include: simplification (reducing vertex count), smoothing (eliminating sharp angles), displacement (moving features apart to prevent overlap), typification (replacing many similar features with fewer representative ones), selection (removing less important features), and aggregation (merging areas). The tile pyramid requires generalization decisions at every zoom level.",
+    "why_it_matters": "Map generalization determines whether a map at a given zoom level looks cluttered and meaningless or clean and legible. tippecanoe's automatic simplification is a form of algorithmic generalization. Understanding when to simplify aggressively vs. preserve detail is one of the core skills of cartographic production.",
+    "key_tools": ["Mapshaper (interactive simplification)", "tippecanoe (automated zoom-level generalization)", "QGIS (generalization tools)", "GDAL/OGR (ogr2ogr simplification)"],
+    "learning_resources": [
+      "https://www.axismaps.com/guide/map-generalization",
+      "https://mapshaper.org",
+      "https://github.com/felt/tippecanoe#generalization"
+    ],
+    "related_concepts": ["Douglas-Peucker Simplification", "Tile Pyramid", "Vector Tiles", "Progressive Disclosure (zoom-based)", "Label Placement"],
+    "difficulty": "Intermediate",
+    "confidence": "High"
+  },
+  {
+    "name": "Label Placement",
+    "category": "Design Principles",
+    "description": "The discipline of positioning text labels on a map to maximize legibility, minimize overlap, and maintain clear association between label and feature. Point label placement follows preference rules (upper-right first, then upper-left, etc.); line labels follow the curve of roads or rivers; polygon labels are placed at centroid or along the longest axis. Automated label placement is one of the hardest problems in computational cartography — production rendering engines (MapLibre GL JS, Mapbox GL JS) use complex label conflict resolution algorithms with configurable priority, overlap settings, and padding.",
+    "why_it_matters": "Poor label placement is one of the most common causes of illegible maps. Understanding how rendering engines handle label collision resolution — and how to configure text-overlap, symbol-avoid-edges, and priority settings — is essential for clean map design at every zoom level.",
+    "key_tools": ["MapLibre GL JS (Style Spec text layers)", "Mapbox Studio", "Maputnik", "QGIS (label engine)", "Mapshaper"],
+    "learning_resources": [
+      "https://docs.mapbox.com/mapbox-gl-js/style-spec/layers/#symbol",
+      "https://www.axismaps.com/guide/labeling",
+      "https://maplibre.org/maplibre-style-spec/layers/#symbol"
+    ],
+    "related_concepts": ["Map Generalization", "Progressive Disclosure (zoom-based)", "Design Principles"],
+    "difficulty": "Intermediate",
+    "confidence": "High"
+  },
+  {
+    "name": "Fog of War (game maps)",
+    "category": "Game Map Concepts",
+    "description": "A game design mechanic that hides unexplored or out-of-sightline areas of a map with darkness (or a fog overlay), revealing terrain only as the player explores or as units gain line-of-sight. Two distinct states are commonly implemented: complete darkness (never visited), and 'shroud' (visited but not currently visible). The term originates from military doctrine, referring to the uncertainty of enemy positions in real war. In games, fog of war systems require visibility computation (shadowcasting algorithms, Bresenham's line algorithm) and per-cell reveal tracking.",
+    "why_it_matters": "Fog of war is one of the most impactful spatial mechanics in games — it transforms a known map into an exploration experience and creates tactical uncertainty. Understanding its implementation (pre-computed visibility tables, real-time shadowcasting, texture masks) helps game developers and worldbuilders design exploration systems. It also has real-world applications in privacy-preserving map displays.",
+    "key_tools": ["Unity (Fog of War plugins)", "Godot (Custom visibility scripts)", "Azgaar Fantasy Map Generator (exploration mode)", "custom WebGL shaders"],
+    "learning_resources": [
+      "https://www.redblobgames.com/articles/visibility",
+      "https://www.redblobgames.com/grids/shadowcasting",
+      "https://gamedevelopment.tutsplus.com/tutorials/how-to-implement-a-fog-of-war-effect-for-your-game--gamedev-5463"
+    ],
+    "related_concepts": ["Procedural Generation", "Spatial Indexing (R-tree)", "Progressive Disclosure (zoom-based)"],
+    "difficulty": "Advanced",
+    "confidence": "High"
+  },
+  {
+    "name": "Scrollytelling",
+    "category": "Interaction Patterns",
+    "description": "A web narrative technique in which the user's scroll position drives the story — triggering map camera movements, layer transitions, data highlights, and visual transformations as the reader progresses through a long-form article. Scrollytelling maps combine the linearity of traditional storytelling with the spatial context of an interactive map. Key technical components: an Intersection Observer API or scrollama.js library to detect scroll position, and a mapping library (MapLibre GL JS) with camera fly-to animations tied to scroll events.",
+    "why_it_matters": "Scrollytelling has become the dominant format for ambitious data journalism map stories — used by NYT, Reuters, The Guardian, and The Pudding. Understanding the scrollytelling pattern — scroll detection, section triggers, camera control — is essential for building modern narrative map experiences.",
+    "key_tools": ["scrollama.js", "Mapbox Storytelling Template", "MapLibre GL JS", "ArcGIS StoryMaps", "GSAP ScrollTrigger"],
+    "learning_resources": [
+      "https://github.com/mapbox/storytelling",
+      "https://github.com/russellsamora/scrollama",
+      "https://pudding.cool/process/how-to-implement-scrollytelling"
+    ],
+    "related_concepts": ["Progressive Disclosure (zoom-based)", "Fog of War (game maps)", "Label Placement"],
+    "difficulty": "Intermediate",
+    "confidence": "High"
+  },
+  {
+    "name": "Heat Maps",
+    "category": "Map Types",
+    "description": "Visualizations that use color gradients to show the spatial density or intensity of point data — where points cluster, colors shift toward a 'hot' end of a color scale (typically blue → green → yellow → red). Kernel density estimation (KDE) is the underlying algorithm: each point contributes a smooth Gaussian kernel, and overlapping kernels sum to create a continuous density surface. Different from choropleth maps (which aggregate to pre-defined areas): heat maps work with raw point coordinates. WebGL-based heat maps (deck.gl HeatmapLayer) can handle millions of points in real time.",
+    "why_it_matters": "Heat maps are one of the most visually immediate ways to show point concentration — crime hotspots, taxi pickups, social media posts, GPS tracks. Understanding when heat maps are appropriate (showing density of events) vs. misleading (when point count is affected by population distribution) is essential for honest spatial visualization.",
+    "key_tools": ["deck.gl (HeatmapLayer)", "Leaflet (Leaflet.heat)", "Kepler.gl", "QGIS (Heatmap renderer)", "GeoPandas + scipy (KDE)"],
+    "learning_resources": [
+      "https://deck.gl/docs/api-reference/aggregation-layers/heatmap-layer",
+      "https://www.axismaps.com/guide/density",
+      "https://python-visualization.github.io/folium/latest/user_guide/plugins/heat_map.html"
+    ],
+    "related_concepts": ["Hexbin Aggregation", "Dot Density Maps", "Choropleth Map"],
+    "difficulty": "Beginner",
+    "confidence": "High"
+  },
+  {
+    "name": "Dot Density Maps",
+    "category": "Map Types",
+    "description": "A thematic map type where dots are randomly placed within geographic areas (counties, tracts) to represent a given quantity — each dot equals N units of whatever is being mapped (population, livestock, votes). Unlike choropleth maps, dot density maps preserve the raw count impression and show relative density visually. Multiple dot types or colors can represent different categories simultaneously, enabling side-by-side comparison within the same geography (e.g., race dot density maps showing different populations as different colored dots).",
+    "why_it_matters": "Dot density maps avoid the fundamental choropleth problem of visual weight given to large but sparsely populated areas. They're particularly powerful for visualizing population distribution and demographic data — the famous racial dot density map of the US by Dustin Cable became one of the most-shared data visualizations of the 2010s.",
+    "key_tools": ["R (sf + ggplot2 dot density)", "GeoPandas + Shapely (random_points_in_polygon)", "QGIS (Dot density renderer)", "Observable Plot"],
+    "learning_resources": [
+      "https://www.axismaps.com/guide/dot-density",
+      "https://www.joshuastevens.net/cartography/make-a-bivariate-choropleth-map",
+      "https://demographics.virginia.edu/DotMap"
+    ],
+    "related_concepts": ["Choropleth Map", "Heat Maps", "Hexbin Aggregation"],
+    "difficulty": "Intermediate",
+    "confidence": "High"
+  },
+  {
+    "name": "Douglas-Peucker Simplification",
+    "category": "Algorithms",
+    "description": "A line simplification algorithm (also called Ramer–Douglas–Peucker) that reduces the number of vertices in a curve while preserving its essential shape. The algorithm recursively marks points as 'significant' based on their perpendicular distance from a line connecting the endpoints of a segment — points closer than an epsilon tolerance are removed. The result is a simplified polyline that approximates the original with far fewer vertices. A core algorithm in cartographic generalization, used by Mapshaper, tippecanoe, Shapely (simplify()), and GDAL.",
+    "why_it_matters": "Douglas-Peucker is the most-used simplification algorithm in web cartography. Understanding epsilon values — too large removes important detail; too small leaves files oversized — is key to optimal tile generation. Knowing when to use Douglas-Peucker vs. topology-preserving simplification (Visvalingam-Whyatt, used in Mapshaper) prevents topology errors in polygon boundaries.",
+    "key_tools": ["Mapshaper", "Shapely (simplify())", "GDAL/OGR (ogr2ogr -simplify)", "tippecanoe (internal simplification)", "PostGIS (ST_Simplify)"],
+    "learning_resources": [
+      "https://cartography-playground.gitlab.io/playgrounds/douglas-peucker-algorithm",
+      "https://mourner.github.io/simplify-js",
+      "https://bost.ocks.org/mike/simplify"
+    ],
+    "related_concepts": ["Map Generalization", "Vector Tiles", "Tile Pyramid"],
+    "difficulty": "Intermediate",
+    "confidence": "High"
+  },
+  {
+    "name": "OGC Web Map Service (WMS)",
+    "category": "Standards",
+    "description": "An Open Geospatial Consortium (OGC) standard interface for serving georeferenced map images over HTTP. A WMS server accepts GetMap requests with bounding box, coordinate reference system, image dimensions, and layer parameters, returning a rendered PNG or JPEG. Unlike vector tiles, WMS returns pre-rendered raster images that can be overlaid on any CRS. Despite being older (introduced 1999), WMS remains widely used in government GIS, ArcGIS Server, GeoServer, and QGIS environments. Related standards: WMTS (tiled WMS), WFS (vector feature service).",
+    "why_it_matters": "WMS is the dominant standard for accessing government and enterprise GIS data in web applications. Knowing how to consume a WMS endpoint (GetCapabilities → GetMap) in Leaflet, OpenLayers, or QGIS unlocks access to thousands of authoritative datasets from national mapping agencies worldwide.",
+    "key_tools": ["OpenLayers (strongest WMS support)", "Leaflet (WMS layer)", "QGIS (WMS connections)", "GeoServer", "MapServer"],
+    "learning_resources": [
+      "https://www.ogc.org/standard/wms",
+      "https://openlayers.org/en/latest/examples/wms-tiled.html",
+      "https://docs.geoserver.org/stable/en/user/services/wms/index.html"
+    ],
+    "related_concepts": ["Vector Tiles", "Coordinate Reference Systems", "Tile Pyramid"],
+    "difficulty": "Intermediate",
+    "confidence": "High"
+  },
+  {
+    "name": "Coordinate Reference Systems",
+    "category": "Standards",
+    "description": "The mathematical framework that defines how coordinates relate to locations on Earth's surface — covering the underlying datum (model of Earth's shape), projection (how 3D Earth is flattened to 2D), and coordinate units (degrees, meters). Each CRS is identified by an EPSG code (European Petroleum Survey Group). Common CRS: WGS 84 (EPSG:4326) — geographic longitude/latitude; Web Mercator (EPSG:3857) — web map Cartesian meters; UTM zones — local metric projections for accurate area/distance. Mismatched CRS is the single most common source of GIS errors.",
+    "why_it_matters": "CRS errors cause datasets to not align (map layers appear in the ocean), incorrect area calculations (using degrees-based CRS for square meter area), and broken geometry operations. Understanding EPSG codes, when to reproject, and which CRS to use for which purpose is foundational GIS literacy.",
+    "key_tools": ["QGIS (on-the-fly reprojection)", "pyproj (Python)", "GDAL/OGR (gdalwarp, ogr2ogr -t_srs)", "PostGIS (ST_Transform)", "epsg.io"],
+    "learning_resources": [
+      "https://epsg.io",
+      "https://proj.org",
+      "https://www.axismaps.com/guide/coordinate-systems"
+    ],
+    "related_concepts": ["Web Mercator Projection", "GeoJSON", "OGC Web Map Service (WMS)"],
+    "difficulty": "Intermediate",
+    "confidence": "High"
+  },
+  {
+    "name": "Hexbin Aggregation",
+    "category": "Map Types",
+    "description": "A method of aggregating point data into a regular hexagonal grid, counting (or summarizing) the points falling within each hexagon and coloring hexbins by the result. Hexagonal bins are preferred over square grids because hexagons are the most efficient shape for covering a plane while maintaining equal distance between all neighboring cell centers — reducing directional bias in density analysis. Used extensively in Uber's H3 library (a hierarchical hexagonal index), deck.gl's HexagonLayer, and Kepler.gl.",
+    "why_it_matters": "Hexbin aggregation solves the overplotting problem for large point datasets (millions of GPS pings, taxi rides, social media check-ins) and avoids the arbitrary boundary effects of county/state choropleth aggregation. H3 (Uber's hexagonal grid system) has become a standard for spatial analytics at scale.",
+    "key_tools": ["deck.gl (HexagonLayer)", "Kepler.gl", "H3 (Uber, Python/JS)", "QGIS (MMQGIS hexagon grid)", "Observable Plot"],
+    "learning_resources": [
+      "https://h3geo.org",
+      "https://deck.gl/docs/api-reference/aggregation-layers/hexagon-layer",
+      "https://www.axismaps.com/guide/density"
+    ],
+    "related_concepts": ["Heat Maps", "Dot Density Maps", "Spatial Indexing (R-tree)"],
+    "difficulty": "Intermediate",
+    "confidence": "High"
+  },
+  {
+    "name": "Progressive Disclosure (zoom-based)",
+    "category": "Interaction Patterns",
+    "description": "A map design pattern in which the level of detail shown increases as the user zooms in, revealing progressively more granular information appropriate to the current scale. At low zoom (global/country level), only major cities and national boundaries are shown; at medium zoom (regional), state borders, secondary roads, and towns appear; at high zoom (street level), individual buildings, POIs, and minor roads are displayed. Implemented via zoom-level-dependent visibility rules in the map style spec (min-zoom, max-zoom properties per layer) and zoom-level-dependent tile content.",
+    "why_it_matters": "Progressive disclosure is what makes web maps legible at any zoom level. Without it, a globally-scoped map would be unreadably cluttered at zoom 0 or uselessly empty at zoom 16. Designing zoom-level transitions — what appears when, with what styling — is a core cartographic skill for both basemap design and data overlay design.",
+    "key_tools": ["MapLibre GL JS (style spec zoom functions)", "Mapbox Studio", "Maputnik", "tippecanoe (zoom-range flags)", "QGIS (scale-dependent rendering)"],
+    "learning_resources": [
+      "https://docs.mapbox.com/help/glossary/zoom-level",
+      "https://maplibre.org/maplibre-style-spec/expressions/#zoom",
+      "https://www.axismaps.com/guide/scale-and-zoom"
+    ],
+    "related_concepts": ["Tile Pyramid", "Vector Tiles", "Map Generalization", "Label Placement"],
+    "difficulty": "Intermediate",
+    "confidence": "High"
+  }
+]
