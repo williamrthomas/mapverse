@@ -1,0 +1,1202 @@
+[
+  {
+    "from_type": "source",
+    "from_name": "OpenStreetMap",
+    "relationship": "pairs_with",
+    "to_type": "tool",
+    "to_name": "MapLibre GL JS",
+    "notes": "OSM vector tiles are the most common deployment target for MapLibre GL JS"
+  },
+  {
+    "from_type": "source",
+    "from_name": "OpenStreetMap",
+    "relationship": "pairs_with",
+    "to_type": "tool",
+    "to_name": "Leaflet",
+    "notes": "Leaflet with OSM raster tiles is the simplest way to add an interactive map to any website"
+  },
+  {
+    "from_type": "source",
+    "from_name": "OpenStreetMap",
+    "relationship": "pairs_with",
+    "to_type": "tool",
+    "to_name": "OSRM (Open Source Routing Machine)",
+    "notes": "OSRM uses OSM road network data as its primary routing graph"
+  },
+  {
+    "from_type": "source",
+    "from_name": "OpenStreetMap",
+    "relationship": "pairs_with",
+    "to_type": "tool",
+    "to_name": "Nominatim",
+    "notes": "Nominatim is the default geocoder built on OSM data"
+  },
+  {
+    "from_type": "source",
+    "from_name": "OpenStreetMap",
+    "relationship": "pairs_with",
+    "to_type": "tool",
+    "to_name": "OSMnx",
+    "notes": "osmnx downloads and analyzes OSM street networks as NetworkX graphs"
+  },
+  {
+    "from_type": "source",
+    "from_name": "OpenStreetMap",
+    "relationship": "pairs_with",
+    "to_type": "tool",
+    "to_name": "tippecanoe",
+    "notes": "tippecanoe converts OSM GeoJSON extracts into optimized vector tile sets"
+  },
+  {
+    "from_type": "source",
+    "from_name": "OpenStreetMap",
+    "relationship": "pairs_with",
+    "to_type": "tool",
+    "to_name": "Mapbox Studio",
+    "notes": "Mapbox Studio uses OSM as the foundation for its default map styles"
+  },
+  {
+    "from_type": "source",
+    "from_name": "OpenStreetMap",
+    "relationship": "pairs_with",
+    "to_type": "tool",
+    "to_name": "QGIS",
+    "notes": "QGIS can load OSM data directly via QuickOSM plugin for spatial analysis"
+  },
+  {
+    "from_type": "source",
+    "from_name": "Natural Earth Data",
+    "relationship": "pairs_with",
+    "to_type": "tool",
+    "to_name": "QGIS",
+    "notes": "Natural Earth shapefiles are a go-to basemap layer in QGIS projects"
+  },
+  {
+    "from_type": "source",
+    "from_name": "Natural Earth Data",
+    "relationship": "pairs_with",
+    "to_type": "tool",
+    "to_name": "Cartopy",
+    "notes": "Cartopy bundles Natural Earth features as default coastlines, borders, and rivers"
+  },
+  {
+    "from_type": "source",
+    "from_name": "Natural Earth Data",
+    "relationship": "pairs_with",
+    "to_type": "tool",
+    "to_name": "Mapshaper",
+    "notes": "Mapshaper is commonly used to simplify Natural Earth polygons for web use"
+  },
+  {
+    "from_type": "source",
+    "from_name": "NASA Earthdata",
+    "relationship": "pairs_with",
+    "to_type": "tool",
+    "to_name": "Rasterio",
+    "notes": "Rasterio reads NASA GeoTIFF raster products for Python-based analysis"
+  },
+  {
+    "from_type": "source",
+    "from_name": "NASA Earthdata",
+    "relationship": "pairs_with",
+    "to_type": "tool",
+    "to_name": "Google Earth Engine Data Catalog",
+    "notes": "NASA datasets are a major component of the Earth Engine data catalog"
+  },
+  {
+    "from_type": "source",
+    "from_name": "USGS National Map",
+    "relationship": "pairs_with",
+    "to_type": "tool",
+    "to_name": "GDAL/OGR",
+    "notes": "GDAL is the standard tool for converting USGS elevation and imagery downloads"
+  },
+  {
+    "from_type": "source",
+    "from_name": "GEBCO (General Bathymetric Chart of the Oceans)",
+    "relationship": "pairs_with",
+    "to_type": "tool",
+    "to_name": "CesiumJS",
+    "notes": "CesiumJS can render GEBCO bathymetry as 3D ocean floor terrain"
+  },
+  {
+    "from_type": "source",
+    "from_name": "US Census TIGER/Line",
+    "relationship": "pairs_with",
+    "to_type": "tool",
+    "to_name": "GeoPandas",
+    "notes": "GeoPandas reads Census TIGER shapefiles for demographic choropleth mapping"
+  },
+  {
+    "from_type": "source",
+    "from_name": "US Census TIGER/Line",
+    "relationship": "pairs_with",
+    "to_type": "tool",
+    "to_name": "Plotly (geographic traces)",
+    "notes": "Plotly choropleth_mapbox uses TIGER geometries for US county/state maps"
+  },
+  {
+    "from_type": "source",
+    "from_name": "NOAA Climate Data Online",
+    "relationship": "pairs_with",
+    "to_type": "tool",
+    "to_name": "Folium",
+    "notes": "Folium is commonly used to plot NOAA weather station data on interactive maps"
+  },
+  {
+    "from_type": "source",
+    "from_name": "OpenTopography",
+    "relationship": "pairs_with",
+    "to_type": "tool",
+    "to_name": "Rasterio",
+    "notes": "Rasterio processes OpenTopography LiDAR-derived DEMs for terrain analysis"
+  },
+  {
+    "from_type": "source",
+    "from_name": "Copernicus Open Access Hub",
+    "relationship": "pairs_with",
+    "to_type": "tool",
+    "to_name": "xarray",
+    "notes": "xarray with rioxarray reads Copernicus Sentinel NetCDF products for climate analysis"
+  },
+  {
+    "from_type": "source",
+    "from_name": "Overture Maps Foundation",
+    "relationship": "pairs_with",
+    "to_type": "tool",
+    "to_name": "deck.gl",
+    "notes": "deck.gl renders massive Overture building footprint and POI datasets via GPU"
+  },
+  {
+    "from_type": "source",
+    "from_name": "David Rumsey Map Collection",
+    "relationship": "pairs_with",
+    "to_type": "tool",
+    "to_name": "Leaflet",
+    "notes": "Leaflet is used to display georeferenced historical maps from the Rumsey collection"
+  },
+  {
+    "from_type": "source",
+    "from_name": "SRTM (Shuttle Radar Topography Mission)",
+    "relationship": "pairs_with",
+    "to_type": "tool",
+    "to_name": "GDAL/OGR",
+    "notes": "GDAL converts SRTM HGT elevation tiles into GeoTIFF for hillshade rendering"
+  },
+  {
+    "from_type": "source",
+    "from_name": "Global Forest Watch",
+    "relationship": "pairs_with",
+    "to_type": "tool",
+    "to_name": "Mapbox GL JS",
+    "notes": "Global Forest Watch uses Mapbox GL JS for its interactive deforestation dashboard"
+  },
+  {
+    "from_type": "source",
+    "from_name": "Sentinel Hub",
+    "relationship": "pairs_with",
+    "to_type": "tool",
+    "to_name": "Rasterio",
+    "notes": "Rasterio processes Sentinel satellite imagery bands for custom visualizations"
+  },
+  {
+    "from_type": "source",
+    "from_name": "ArcticDEM",
+    "relationship": "pairs_with",
+    "to_type": "tool",
+    "to_name": "CesiumJS",
+    "notes": "CesiumJS renders ArcticDEM as 3D terrain for polar visualization"
+  },
+  {
+    "from_type": "source",
+    "from_name": "ERA5 (ECMWF Reanalysis v5)",
+    "relationship": "pairs_with",
+    "to_type": "tool",
+    "to_name": "xarray",
+    "notes": "xarray is the standard Python tool for reading ERA5 NetCDF climate reanalysis data"
+  },
+  {
+    "from_type": "source",
+    "from_name": "GBIF (Global Biodiversity Information Facility)",
+    "relationship": "pairs_with",
+    "to_type": "tool",
+    "to_name": "GeoPandas",
+    "notes": "GeoPandas maps GBIF species occurrence records as point distributions"
+  },
+  {
+    "from_type": "source",
+    "from_name": "Google Earth Engine Data Catalog",
+    "relationship": "pairs_with",
+    "to_type": "tool",
+    "to_name": "Folium",
+    "notes": "geemap exports Earth Engine results to Folium for interactive web maps"
+  },
+  {
+    "from_type": "source",
+    "from_name": "Microsoft Planetary Computer",
+    "relationship": "pairs_with",
+    "to_type": "tool",
+    "to_name": "xarray",
+    "notes": "Planetary Computer's STAC catalog integrates with xarray for cloud-native raster analysis"
+  },
+  {
+    "from_type": "source",
+    "from_name": "GTFS (General Transit Feed Specification)",
+    "relationship": "pairs_with",
+    "to_type": "tool",
+    "to_name": "Kepler.gl",
+    "notes": "Kepler.gl visualizes GTFS transit routes and stop patterns on WebGL maps"
+  },
+  {
+    "from_type": "source",
+    "from_name": "Global Human Settlement Layer (GHSL)",
+    "relationship": "pairs_with",
+    "to_type": "tool",
+    "to_name": "QGIS",
+    "notes": "QGIS loads GHSL raster grids for urban growth and population density analysis"
+  },
+  {
+    "from_type": "source",
+    "from_name": "OpenRailwayMap",
+    "relationship": "pairs_with",
+    "to_type": "tool",
+    "to_name": "OpenLayers",
+    "notes": "OpenRailwayMap renders its railway data overlay using OpenLayers"
+  },
+  {
+    "from_type": "source",
+    "from_name": "HydroSHEDS",
+    "relationship": "pairs_with",
+    "to_type": "tool",
+    "to_name": "QGIS",
+    "notes": "QGIS uses HydroSHEDS basin boundaries for watershed delineation analysis"
+  },
+  {
+    "from_type": "source",
+    "from_name": "Microsoft Global Building Footprints",
+    "relationship": "pairs_with",
+    "to_type": "tool",
+    "to_name": "tippecanoe",
+    "notes": "tippecanoe converts Microsoft's 1.8B building footprints GeoJSON into servable tiles"
+  },
+  {
+    "from_type": "source",
+    "from_name": "ACLED (Armed Conflict Location & Event Data)",
+    "relationship": "pairs_with",
+    "to_type": "tool",
+    "to_name": "Kepler.gl",
+    "notes": "Kepler.gl maps ACLED conflict event points with temporal animation"
+  },
+  {
+    "from_type": "source",
+    "from_name": "WorldPop",
+    "relationship": "pairs_with",
+    "to_type": "tool",
+    "to_name": "QGIS",
+    "notes": "QGIS loads WorldPop raster grids for population distribution analysis"
+  },
+  {
+    "from_type": "tool",
+    "from_name": "tippecanoe",
+    "relationship": "implements",
+    "to_type": "concept",
+    "to_name": "Tile Pyramid",
+    "notes": "tippecanoe generates multi-zoom tile pyramids from flat GeoJSON input"
+  },
+  {
+    "from_type": "tool",
+    "from_name": "tippecanoe",
+    "relationship": "implements",
+    "to_type": "concept",
+    "to_name": "Vector Tiles",
+    "notes": "tippecanoe is the reference tool for creating Mapbox Vector Tiles"
+  },
+  {
+    "from_type": "tool",
+    "from_name": "MapLibre GL JS",
+    "relationship": "implements",
+    "to_type": "concept",
+    "to_name": "Vector Tiles",
+    "notes": "MapLibre renders vector tiles with WebGL using the Mapbox Style specification"
+  },
+  {
+    "from_type": "tool",
+    "from_name": "MapLibre GL JS",
+    "relationship": "implements",
+    "to_type": "concept",
+    "to_name": "Mapbox Style Specification (Style JSON)",
+    "notes": "MapLibre GL JS implements the full Mapbox Style JSON spec for map rendering"
+  },
+  {
+    "from_type": "tool",
+    "from_name": "Mapshaper",
+    "relationship": "implements",
+    "to_type": "concept",
+    "to_name": "Douglas-Peucker Simplification",
+    "notes": "Mapshaper uses Douglas-Peucker and Visvalingam simplification to reduce polygon complexity"
+  },
+  {
+    "from_type": "tool",
+    "from_name": "Mapshaper",
+    "relationship": "implements",
+    "to_type": "concept",
+    "to_name": "TopoJSON",
+    "notes": "Mapshaper is the primary tool for converting between GeoJSON and TopoJSON"
+  },
+  {
+    "from_type": "tool",
+    "from_name": "GeoPandas",
+    "relationship": "implements",
+    "to_type": "concept",
+    "to_name": "GeoJSON",
+    "notes": "GeoPandas reads and writes GeoJSON as its primary interchange format"
+  },
+  {
+    "from_type": "tool",
+    "from_name": "GeoPandas",
+    "relationship": "implements",
+    "to_type": "concept",
+    "to_name": "Shapefile",
+    "notes": "GeoPandas reads Shapefiles via Fiona as its most common vector input format"
+  },
+  {
+    "from_type": "tool",
+    "from_name": "PostGIS",
+    "relationship": "implements",
+    "to_type": "concept",
+    "to_name": "Spatial Indexing (R-tree)",
+    "notes": "PostGIS uses GiST R-tree indexes for fast spatial queries"
+  },
+  {
+    "from_type": "tool",
+    "from_name": "Nominatim",
+    "relationship": "implements",
+    "to_type": "concept",
+    "to_name": "Geocoding",
+    "notes": "Nominatim is the reference open-source implementation of forward and reverse geocoding"
+  },
+  {
+    "from_type": "tool",
+    "from_name": "OSRM (Open Source Routing Machine)",
+    "relationship": "implements",
+    "to_type": "concept",
+    "to_name": "A* Pathfinding",
+    "notes": "OSRM uses contraction hierarchies (building on A* principles) for fastest-path routing"
+  },
+  {
+    "from_type": "tool",
+    "from_name": "OSRM (Open Source Routing Machine)",
+    "relationship": "implements",
+    "to_type": "concept",
+    "to_name": "Dijkstra's Algorithm",
+    "notes": "OSRM's core routing uses Dijkstra-based shortest path computation"
+  },
+  {
+    "from_type": "tool",
+    "from_name": "Leaflet",
+    "relationship": "implements",
+    "to_type": "concept",
+    "to_name": "Progressive Disclosure (zoom-based)",
+    "notes": "Leaflet's marker clustering plugin is a classic example of zoom-based progressive disclosure"
+  },
+  {
+    "from_type": "tool",
+    "from_name": "CesiumJS",
+    "relationship": "implements",
+    "to_type": "concept",
+    "to_name": "OGC 3D Tiles",
+    "notes": "CesiumJS is the reference renderer for OGC 3D Tiles specification"
+  },
+  {
+    "from_type": "tool",
+    "from_name": "CesiumJS",
+    "relationship": "implements",
+    "to_type": "concept",
+    "to_name": "Coordinate Reference Systems",
+    "notes": "CesiumJS handles WGS84, ECEF, and multiple CRS conversions for 3D globe rendering"
+  },
+  {
+    "from_type": "tool",
+    "from_name": "deck.gl",
+    "relationship": "implements",
+    "to_type": "concept",
+    "to_name": "Hexbin Aggregation",
+    "notes": "deck.gl's HexagonLayer implements GPU-accelerated hexbin aggregation"
+  },
+  {
+    "from_type": "tool",
+    "from_name": "deck.gl",
+    "relationship": "implements",
+    "to_type": "concept",
+    "to_name": "Heat Maps",
+    "notes": "deck.gl's HeatmapLayer renders density-based heat maps with GPU acceleration"
+  },
+  {
+    "from_type": "tool",
+    "from_name": "Kepler.gl",
+    "relationship": "implements",
+    "to_type": "concept",
+    "to_name": "Heat Maps",
+    "notes": "Kepler.gl offers built-in heat map rendering with time-based animation"
+  },
+  {
+    "from_type": "tool",
+    "from_name": "GDAL/OGR",
+    "relationship": "implements",
+    "to_type": "concept",
+    "to_name": "Cloud-Optimized GeoTIFF (COG)",
+    "notes": "GDAL creates and reads Cloud-Optimized GeoTIFFs with its COG driver"
+  },
+  {
+    "from_type": "tool",
+    "from_name": "GDAL/OGR",
+    "relationship": "implements",
+    "to_type": "concept",
+    "to_name": "GeoPackage",
+    "notes": "GDAL reads and writes OGC GeoPackage as a modern alternative to Shapefiles"
+  },
+  {
+    "from_type": "tool",
+    "from_name": "Rasterio",
+    "relationship": "implements",
+    "to_type": "concept",
+    "to_name": "Cloud-Optimized GeoTIFF (COG)",
+    "notes": "Rasterio with rio-cogeo creates and validates Cloud-Optimized GeoTIFFs"
+  },
+  {
+    "from_type": "tool",
+    "from_name": "Folium",
+    "relationship": "implements",
+    "to_type": "concept",
+    "to_name": "Choropleth Map",
+    "notes": "Folium's choropleth method creates colored polygon maps from GeoJSON + data"
+  },
+  {
+    "from_type": "tool",
+    "from_name": "Mapbox Studio",
+    "relationship": "implements",
+    "to_type": "concept",
+    "to_name": "Mapbox Style Specification (Style JSON)",
+    "notes": "Mapbox Studio is the visual editor for creating Mapbox Style JSON documents"
+  },
+  {
+    "from_type": "tool",
+    "from_name": "Maputnik",
+    "relationship": "implements",
+    "to_type": "concept",
+    "to_name": "Mapbox Style Specification (Style JSON)",
+    "notes": "Maputnik is the open-source visual editor for Mapbox Style JSON"
+  },
+  {
+    "from_type": "tool",
+    "from_name": "QGIS",
+    "relationship": "implements",
+    "to_type": "concept",
+    "to_name": "Styled Layer Descriptor (SLD)",
+    "notes": "QGIS exports map styles as OGC SLD for interoperability with GeoServer"
+  },
+  {
+    "from_type": "tool",
+    "from_name": "TileServer GL",
+    "relationship": "implements",
+    "to_type": "concept",
+    "to_name": "MBTiles",
+    "notes": "TileServer GL serves MBTiles archives as vector or raster tile endpoints"
+  },
+  {
+    "from_type": "tool",
+    "from_name": "TileServer GL",
+    "relationship": "implements",
+    "to_type": "concept",
+    "to_name": "Mapbox Vector Tile Specification",
+    "notes": "TileServer GL serves MVT tiles conforming to the Mapbox Vector Tile spec"
+  },
+  {
+    "from_type": "tool",
+    "from_name": "pyproj",
+    "relationship": "implements",
+    "to_type": "concept",
+    "to_name": "Coordinate Reference Systems",
+    "notes": "pyproj is the Python wrapper for PROJ, the definitive CRS transformation library"
+  },
+  {
+    "from_type": "tool",
+    "from_name": "Cartopy",
+    "relationship": "implements",
+    "to_type": "concept",
+    "to_name": "Mercator Projection",
+    "notes": "Cartopy provides Mercator and dozens of other map projections via PROJ"
+  },
+  {
+    "from_type": "tool",
+    "from_name": "h3-py",
+    "relationship": "implements",
+    "to_type": "concept",
+    "to_name": "Hexbin Aggregation",
+    "notes": "H3 implements Uber's hierarchical hexagonal spatial index for aggregation"
+  },
+  {
+    "from_type": "tool",
+    "from_name": "Azgaar Fantasy Map Generator",
+    "relationship": "implements",
+    "to_type": "concept",
+    "to_name": "Voronoi Diagrams",
+    "notes": "Azgaar uses Voronoi tessellation to generate fantasy world political boundaries"
+  },
+  {
+    "from_type": "tool",
+    "from_name": "Azgaar Fantasy Map Generator",
+    "relationship": "implements",
+    "to_type": "concept",
+    "to_name": "Procedural Terrain Generation",
+    "notes": "Azgaar procedurally generates heightmaps, rivers, and biomes for fantasy worlds"
+  },
+  {
+    "from_type": "tool",
+    "from_name": "Azgaar Fantasy Map Generator",
+    "relationship": "implements",
+    "to_type": "concept",
+    "to_name": "Biome Distribution (Whittaker Diagram)",
+    "notes": "Azgaar assigns biomes based on temperature and precipitation using Whittaker classification"
+  },
+  {
+    "from_type": "tool",
+    "from_name": "Wonderdraft",
+    "relationship": "implements",
+    "to_type": "concept",
+    "to_name": "Terrain/Hillshade Map",
+    "notes": "Wonderdraft renders terrain with hillshade-style elevation visualization"
+  },
+  {
+    "from_type": "tool",
+    "from_name": "FastNoiseLite",
+    "relationship": "implements",
+    "to_type": "concept",
+    "to_name": "Perlin Noise",
+    "notes": "FastNoiseLite implements Perlin, Simplex, and cellular noise for terrain generation"
+  },
+  {
+    "from_type": "tool",
+    "from_name": "Mapgen4",
+    "relationship": "implements",
+    "to_type": "concept",
+    "to_name": "Voronoi Diagrams",
+    "notes": "Mapgen4 uses Voronoi polygons as the foundation for procedural terrain patches"
+  },
+  {
+    "from_type": "tool",
+    "from_name": "Mapgen4",
+    "relationship": "implements",
+    "to_type": "concept",
+    "to_name": "Delaunay Triangulation",
+    "notes": "Mapgen4 builds Delaunay meshes to interpolate elevation between Voronoi seed points"
+  },
+  {
+    "from_type": "tool",
+    "from_name": "Protomaps",
+    "relationship": "implements",
+    "to_type": "concept",
+    "to_name": "PMTiles",
+    "notes": "Protomaps created the PMTiles format for serverless, single-file tile archives"
+  },
+  {
+    "from_type": "tool",
+    "from_name": "Datawrapper",
+    "relationship": "implements",
+    "to_type": "concept",
+    "to_name": "Choropleth Map",
+    "notes": "Datawrapper makes it easy to create publication-quality choropleth maps from CSV data"
+  },
+  {
+    "from_type": "tool",
+    "from_name": "Flourish",
+    "relationship": "implements",
+    "to_type": "concept",
+    "to_name": "Flow Map",
+    "notes": "Flourish includes templates for animated origin-destination flow maps"
+  },
+  {
+    "from_type": "tool",
+    "from_name": "Segment Geospatial (samgeo)",
+    "relationship": "implements",
+    "to_type": "concept",
+    "to_name": "Heat Maps",
+    "notes": "Segment Geospatial uses SAM to identify features in satellite imagery for spatial analysis"
+  },
+  {
+    "from_type": "tool",
+    "from_name": "Foundry Virtual Tabletop",
+    "relationship": "implements",
+    "to_type": "concept",
+    "to_name": "Fog of War (game maps)",
+    "notes": "Foundry VTT implements dynamic fog of war that reveals as tokens explore"
+  },
+  {
+    "from_type": "tool",
+    "from_name": "Foundry Virtual Tabletop",
+    "relationship": "implements",
+    "to_type": "concept",
+    "to_name": "Hex Grid Maps",
+    "notes": "Foundry VTT supports hex grid overlays for tactical RPG map play"
+  },
+  {
+    "from_type": "inspiration",
+    "from_name": "Strava Global Heatmap",
+    "relationship": "built_with",
+    "to_type": "tool",
+    "to_name": "deck.gl",
+    "notes": "Custom WebGL rendering with GPU aggregation similar to deck.gl's HeatmapLayer"
+  },
+  {
+    "from_type": "inspiration",
+    "from_name": "Radio Garden",
+    "relationship": "built_with",
+    "to_type": "tool",
+    "to_name": "Leaflet",
+    "notes": "Radio Garden uses a globe-like Leaflet interface for station browsing"
+  },
+  {
+    "from_type": "inspiration",
+    "from_name": "Google Earth Timelapse",
+    "relationship": "built_with",
+    "to_type": "tool",
+    "to_name": "Google Earth Engine Data Catalog",
+    "notes": "Built on Google Earth Engine's petabyte-scale satellite imagery processing"
+  },
+  {
+    "from_type": "inspiration",
+    "from_name": "FlightRadar24",
+    "relationship": "built_with",
+    "to_type": "tool",
+    "to_name": "Leaflet",
+    "notes": "FlightRadar24 renders aircraft positions on a Leaflet-based map"
+  },
+  {
+    "from_type": "inspiration",
+    "from_name": "Windy.com",
+    "relationship": "built_with",
+    "to_type": "tool",
+    "to_name": "Leaflet",
+    "notes": "Windy.com uses a customized Leaflet map as its base rendering layer"
+  },
+  {
+    "from_type": "inspiration",
+    "from_name": "NUKEMAP",
+    "relationship": "built_with",
+    "to_type": "tool",
+    "to_name": "Leaflet",
+    "notes": "NUKEMAP uses Leaflet with custom circle overlays for blast radius visualization"
+  },
+  {
+    "from_type": "inspiration",
+    "from_name": "Submarine Cable Map (TeleGeography)",
+    "relationship": "built_with",
+    "to_type": "tool",
+    "to_name": "Mapbox GL JS",
+    "notes": "The cable map uses Mapbox GL JS for smooth vector rendering of undersea routes"
+  },
+  {
+    "from_type": "inspiration",
+    "from_name": "McBroken",
+    "relationship": "built_with",
+    "to_type": "tool",
+    "to_name": "Mapbox GL JS",
+    "notes": "McBroken displays ice cream machine status using Mapbox GL JS markers"
+  },
+  {
+    "from_type": "inspiration",
+    "from_name": "NYT COVID-19 Tracker Map",
+    "relationship": "built_with",
+    "to_type": "tool",
+    "to_name": "Mapbox GL JS",
+    "notes": "NYT's COVID maps used Mapbox GL JS for county-level choropleth rendering"
+  },
+  {
+    "from_type": "inspiration",
+    "from_name": "Ventusky",
+    "relationship": "built_with",
+    "to_type": "tool",
+    "to_name": "OpenLayers",
+    "notes": "Ventusky uses OpenLayers with custom WebGL particle rendering for weather"
+  },
+  {
+    "from_type": "inspiration",
+    "from_name": "Wind Map (hint.fm/wind)",
+    "relationship": "built_with",
+    "to_type": "tool",
+    "to_name": "deck.gl",
+    "notes": "The Wind Map uses canvas-based particle animation inspired by GPU techniques"
+  },
+  {
+    "from_type": "inspiration",
+    "from_name": "Earth — Global Weather Globe (earth.nullschool.net)",
+    "relationship": "built_with",
+    "to_type": "tool",
+    "to_name": "deck.gl",
+    "notes": "earth.nullschool.net uses a custom WebGL globe renderer for weather animation"
+  },
+  {
+    "from_type": "inspiration",
+    "from_name": "The Racial Dot Map",
+    "relationship": "built_with",
+    "to_type": "tool",
+    "to_name": "Mapbox GL JS",
+    "notes": "The Racial Dot Map uses vector tiles for rendering billions of census dots"
+  },
+  {
+    "from_type": "inspiration",
+    "from_name": "Global Fishing Watch",
+    "relationship": "built_with",
+    "to_type": "tool",
+    "to_name": "deck.gl",
+    "notes": "Global Fishing Watch uses deck.gl for GPU-rendered vessel track visualization"
+  },
+  {
+    "from_type": "inspiration",
+    "from_name": "The True Size Of",
+    "relationship": "built_with",
+    "to_type": "tool",
+    "to_name": "Leaflet",
+    "notes": "The True Size Of uses Leaflet with Mercator projection to drag country outlines"
+  },
+  {
+    "from_type": "inspiration",
+    "from_name": "NACIS Atlas of Design",
+    "relationship": "built_with",
+    "to_type": "tool",
+    "to_name": "QGIS",
+    "notes": "Many Atlas of Design entries are produced in QGIS with custom cartographic styling"
+  },
+  {
+    "from_type": "inspiration",
+    "from_name": "Civilization VI — Procedural Hex World and Fog of War",
+    "relationship": "built_with",
+    "to_type": "tool",
+    "to_name": "Foundry Virtual Tabletop",
+    "notes": "Civ VI implements hex grid maps with procedural terrain and fog of war — concepts shared by Foundry VTT"
+  },
+  {
+    "from_type": "inspiration",
+    "from_name": "Strava Global Heatmap",
+    "relationship": "uses",
+    "to_type": "source",
+    "to_name": "Strava Metro",
+    "notes": "Built from Strava Metro's aggregated GPS activity data"
+  },
+  {
+    "from_type": "inspiration",
+    "from_name": "FlightRadar24",
+    "relationship": "uses",
+    "to_type": "source",
+    "to_name": "ADS-B Exchange",
+    "notes": "FlightRadar24 receives ADS-B transponder data from aircraft"
+  },
+  {
+    "from_type": "inspiration",
+    "from_name": "Windy.com",
+    "relationship": "uses",
+    "to_type": "source",
+    "to_name": "ERA5 (ECMWF Reanalysis v5)",
+    "notes": "Windy.com displays ECMWF weather model forecast data"
+  },
+  {
+    "from_type": "inspiration",
+    "from_name": "Google Earth Timelapse",
+    "relationship": "uses",
+    "to_type": "source",
+    "to_name": "NASA Earthdata",
+    "notes": "Timelapse composites Landsat and Sentinel satellite imagery"
+  },
+  {
+    "from_type": "inspiration",
+    "from_name": "Light Pollution Map",
+    "relationship": "uses",
+    "to_type": "source",
+    "to_name": "Nighttime Lights (VIIRS/DMSP)",
+    "notes": "Light pollution visualization uses VIIRS nighttime satellite radiance data"
+  },
+  {
+    "from_type": "inspiration",
+    "from_name": "Ventusky",
+    "relationship": "uses",
+    "to_type": "source",
+    "to_name": "ERA5 (ECMWF Reanalysis v5)",
+    "notes": "Ventusky visualizes ECMWF, GFS, and other weather model outputs"
+  },
+  {
+    "from_type": "inspiration",
+    "from_name": "Global Fishing Watch",
+    "relationship": "uses",
+    "to_type": "source",
+    "to_name": "MarineTraffic",
+    "notes": "Uses AIS vessel tracking data to identify fishing activity patterns"
+  },
+  {
+    "from_type": "inspiration",
+    "from_name": "USGS Earthquake Hazards Program — Latest Earthquakes Map",
+    "relationship": "uses",
+    "to_type": "source",
+    "to_name": "USGS National Map",
+    "notes": "Real-time earthquake feed from USGS seismic monitoring network"
+  },
+  {
+    "from_type": "inspiration",
+    "from_name": "iNaturalist Explore Map",
+    "relationship": "uses",
+    "to_type": "source",
+    "to_name": "GBIF (Global Biodiversity Information Facility)",
+    "notes": "iNaturalist contributes observations to GBIF and uses its taxonomic backbone"
+  },
+  {
+    "from_type": "inspiration",
+    "from_name": "OpenSeaMap",
+    "relationship": "uses",
+    "to_type": "source",
+    "to_name": "OpenStreetMap",
+    "notes": "OpenSeaMap overlays nautical data on OpenStreetMap base tiles"
+  },
+  {
+    "from_type": "inspiration",
+    "from_name": "The Pudding Maps",
+    "relationship": "uses",
+    "to_type": "source",
+    "to_name": "US Census TIGER/Line",
+    "notes": "Many Pudding data stories use Census geographic boundaries"
+  },
+  {
+    "from_type": "inspiration",
+    "from_name": "NYT COVID-19 Tracker Map",
+    "relationship": "uses",
+    "to_type": "source",
+    "to_name": "US Census TIGER/Line",
+    "notes": "NYT used Census county boundaries for COVID case rate choropleth"
+  },
+  {
+    "from_type": "inspiration",
+    "from_name": "The Racial Dot Map",
+    "relationship": "uses",
+    "to_type": "source",
+    "to_name": "US Census TIGER/Line",
+    "notes": "Each dot represents one person from US Census block-level data"
+  },
+  {
+    "from_type": "inspiration",
+    "from_name": "Hoodmaps",
+    "relationship": "uses",
+    "to_type": "source",
+    "to_name": "OpenStreetMap",
+    "notes": "Hoodmaps uses OSM as its base layer for crowdsourced neighborhood labels"
+  },
+  {
+    "from_type": "concept",
+    "from_name": "Vector Tiles",
+    "relationship": "related_to",
+    "to_type": "concept",
+    "to_name": "Tile Pyramid",
+    "notes": "Vector tiles are organized in a tile pyramid structure across zoom levels"
+  },
+  {
+    "from_type": "concept",
+    "from_name": "Vector Tiles",
+    "relationship": "related_to",
+    "to_type": "concept",
+    "to_name": "PMTiles",
+    "notes": "PMTiles is a single-file archive format for storing and serving vector tiles"
+  },
+  {
+    "from_type": "concept",
+    "from_name": "Vector Tiles",
+    "relationship": "related_to",
+    "to_type": "concept",
+    "to_name": "MBTiles",
+    "notes": "MBTiles is an SQLite container for vector (or raster) tile pyramids"
+  },
+  {
+    "from_type": "concept",
+    "from_name": "Vector Tiles",
+    "relationship": "related_to",
+    "to_type": "concept",
+    "to_name": "Mapbox Vector Tile Specification",
+    "notes": "The Mapbox Vector Tile spec defines the binary encoding for vector tiles"
+  },
+  {
+    "from_type": "concept",
+    "from_name": "GeoJSON",
+    "relationship": "related_to",
+    "to_type": "concept",
+    "to_name": "TopoJSON",
+    "notes": "TopoJSON extends GeoJSON by encoding topology to eliminate redundant arcs"
+  },
+  {
+    "from_type": "concept",
+    "from_name": "GeoJSON",
+    "relationship": "related_to",
+    "to_type": "concept",
+    "to_name": "Shapefile",
+    "notes": "GeoJSON has largely replaced Shapefiles for web-based geospatial interchange"
+  },
+  {
+    "from_type": "concept",
+    "from_name": "GeoJSON",
+    "relationship": "related_to",
+    "to_type": "concept",
+    "to_name": "GeoParquet",
+    "notes": "GeoParquet brings columnar performance to GeoJSON-like geospatial data"
+  },
+  {
+    "from_type": "concept",
+    "from_name": "Choropleth Map",
+    "relationship": "related_to",
+    "to_type": "concept",
+    "to_name": "Bivariate Choropleth",
+    "notes": "Bivariate choropleth extends standard choropleth by encoding two variables simultaneously"
+  },
+  {
+    "from_type": "concept",
+    "from_name": "Choropleth Map",
+    "relationship": "related_to",
+    "to_type": "concept",
+    "to_name": "Proportional Symbol Map",
+    "notes": "Both are thematic map types — choropleth for areas, proportional symbol for points"
+  },
+  {
+    "from_type": "concept",
+    "from_name": "Choropleth Map",
+    "relationship": "related_to",
+    "to_type": "concept",
+    "to_name": "Cartogram",
+    "notes": "Cartograms distort choropleth geography to make area proportional to the data value"
+  },
+  {
+    "from_type": "concept",
+    "from_name": "Heat Maps",
+    "relationship": "related_to",
+    "to_type": "concept",
+    "to_name": "Hexbin Aggregation",
+    "notes": "Both aggregate point data into area-based density representations"
+  },
+  {
+    "from_type": "concept",
+    "from_name": "Heat Maps",
+    "relationship": "related_to",
+    "to_type": "concept",
+    "to_name": "Dot Density Maps",
+    "notes": "Dot density shows individual points; heat maps blur them into continuous surfaces"
+  },
+  {
+    "from_type": "concept",
+    "from_name": "Coordinate Reference Systems",
+    "relationship": "related_to",
+    "to_type": "concept",
+    "to_name": "Web Mercator Projection",
+    "notes": "Web Mercator (EPSG:3857) is the default CRS for web mapping"
+  },
+  {
+    "from_type": "concept",
+    "from_name": "Coordinate Reference Systems",
+    "relationship": "related_to",
+    "to_type": "concept",
+    "to_name": "Mercator Projection",
+    "notes": "The original Mercator is the cartographic basis for Web Mercator"
+  },
+  {
+    "from_type": "concept",
+    "from_name": "Web Mercator Projection",
+    "relationship": "related_to",
+    "to_type": "concept",
+    "to_name": "Mercator Projection",
+    "notes": "Web Mercator is a simplified version of the original Mercator for web tile grids"
+  },
+  {
+    "from_type": "concept",
+    "from_name": "Mercator Projection",
+    "relationship": "related_to",
+    "to_type": "concept",
+    "to_name": "Robinson Projection",
+    "notes": "Robinson is a common alternative to Mercator for world maps with less polar distortion"
+  },
+  {
+    "from_type": "concept",
+    "from_name": "Mercator Projection",
+    "relationship": "related_to",
+    "to_type": "concept",
+    "to_name": "Equal Earth Projection",
+    "notes": "Equal Earth preserves area — the key property Mercator sacrifices"
+  },
+  {
+    "from_type": "concept",
+    "from_name": "Douglas-Peucker Simplification",
+    "relationship": "related_to",
+    "to_type": "concept",
+    "to_name": "Map Generalization",
+    "notes": "Douglas-Peucker is the most common algorithm for implementing map generalization"
+  },
+  {
+    "from_type": "concept",
+    "from_name": "Spatial Indexing (R-tree)",
+    "relationship": "related_to",
+    "to_type": "concept",
+    "to_name": "Spatial Partitioning (BSP Trees / Quadtrees)",
+    "notes": "Both are spatial data structures — R-trees for querying, BSP/quadtrees for partitioning"
+  },
+  {
+    "from_type": "concept",
+    "from_name": "A* Pathfinding",
+    "relationship": "related_to",
+    "to_type": "concept",
+    "to_name": "Dijkstra's Algorithm",
+    "notes": "A* extends Dijkstra's algorithm with a heuristic function for faster goal-directed search"
+  },
+  {
+    "from_type": "concept",
+    "from_name": "Dijkstra's Algorithm",
+    "relationship": "related_to",
+    "to_type": "concept",
+    "to_name": "Navigation Mesh (NavMesh)",
+    "notes": "NavMesh pathfinding uses Dijkstra or A* on a polygon graph rather than a grid"
+  },
+  {
+    "from_type": "concept",
+    "from_name": "Voronoi Diagrams",
+    "relationship": "related_to",
+    "to_type": "concept",
+    "to_name": "Delaunay Triangulation",
+    "notes": "Voronoi and Delaunay are dual graphs — every Delaunay mesh has a corresponding Voronoi"
+  },
+  {
+    "from_type": "concept",
+    "from_name": "Perlin Noise",
+    "relationship": "related_to",
+    "to_type": "concept",
+    "to_name": "Procedural Terrain Generation",
+    "notes": "Perlin noise is the foundation algorithm for most procedural terrain generators"
+  },
+  {
+    "from_type": "concept",
+    "from_name": "Fog of War (game maps)",
+    "relationship": "related_to",
+    "to_type": "concept",
+    "to_name": "Minimap",
+    "notes": "Minimaps often show fog of war state — revealed vs unexplored territory"
+  },
+  {
+    "from_type": "concept",
+    "from_name": "Fog of War (game maps)",
+    "relationship": "related_to",
+    "to_type": "concept",
+    "to_name": "Progressive Disclosure (zoom-based)",
+    "notes": "Both concepts control information revelation — fog of war by exploration, progressive disclosure by zoom"
+  },
+  {
+    "from_type": "concept",
+    "from_name": "Fast Travel",
+    "relationship": "related_to",
+    "to_type": "concept",
+    "to_name": "Waypoint Systems",
+    "notes": "Fast travel typically teleports between discovered waypoints"
+  },
+  {
+    "from_type": "concept",
+    "from_name": "Level Streaming",
+    "relationship": "related_to",
+    "to_type": "concept",
+    "to_name": "Tile Pyramid",
+    "notes": "Both load data on demand by spatial region — level streaming for 3D worlds, tile pyramids for maps"
+  },
+  {
+    "from_type": "concept",
+    "from_name": "Hex Grid Maps",
+    "relationship": "related_to",
+    "to_type": "concept",
+    "to_name": "Biome Distribution (Whittaker Diagram)",
+    "notes": "Strategy games use hex grids with biome assignment based on climate parameters"
+  },
+  {
+    "from_type": "concept",
+    "from_name": "Cloud-Optimized GeoTIFF (COG)",
+    "relationship": "related_to",
+    "to_type": "concept",
+    "to_name": "STAC (SpatioTemporal Asset Catalog)",
+    "notes": "STAC catalogs typically reference COGs as the default cloud-native raster format"
+  },
+  {
+    "from_type": "concept",
+    "from_name": "FlatGeobuf",
+    "relationship": "related_to",
+    "to_type": "concept",
+    "to_name": "GeoJSON",
+    "notes": "FlatGeobuf is a binary-encoded alternative to GeoJSON optimized for streaming and spatial filtering"
+  },
+  {
+    "from_type": "concept",
+    "from_name": "OGC Web Map Service (WMS)",
+    "relationship": "related_to",
+    "to_type": "concept",
+    "to_name": "OGC Web Feature Service (WFS)",
+    "notes": "WMS serves rendered map images; WFS serves raw vector features — complementary OGC standards"
+  },
+  {
+    "from_type": "concept",
+    "from_name": "OGC Web Map Service (WMS)",
+    "relationship": "related_to",
+    "to_type": "concept",
+    "to_name": "OGC Web Map Tile Service (WMTS)",
+    "notes": "WMTS is the tiled version of WMS — pre-rendered image tiles instead of dynamic rendering"
+  },
+  {
+    "from_type": "concept",
+    "from_name": "Mapbox Style Specification (Style JSON)",
+    "relationship": "related_to",
+    "to_type": "concept",
+    "to_name": "Styled Layer Descriptor (SLD)",
+    "notes": "Both are map styling specifications — Style JSON for web vector tiles, SLD for OGC WMS/WFS"
+  },
+  {
+    "from_type": "concept",
+    "from_name": "Terrain/Hillshade Map",
+    "relationship": "related_to",
+    "to_type": "concept",
+    "to_name": "3D Extrusion Map",
+    "notes": "Both visualize elevation — hillshade as shaded relief, 3D extrusion as raised geometry"
+  },
+  {
+    "from_type": "concept",
+    "from_name": "Terrain/Hillshade Map",
+    "relationship": "related_to",
+    "to_type": "concept",
+    "to_name": "Topographic Map",
+    "notes": "Topographic maps use contour lines; hillshade adds visual depth through shadow simulation"
+  },
+  {
+    "from_type": "concept",
+    "from_name": "Scrollytelling",
+    "relationship": "related_to",
+    "to_type": "concept",
+    "to_name": "Flow Map",
+    "notes": "Scrollytelling maps often animate flow patterns as the reader scrolls through chapters"
+  },
+  {
+    "from_type": "concept",
+    "from_name": "Marching Squares (contour generation)",
+    "relationship": "related_to",
+    "to_type": "concept",
+    "to_name": "Topographic Map",
+    "notes": "Marching squares generates the contour lines that define topographic maps"
+  },
+  {
+    "from_type": "concept",
+    "from_name": "Flood Fill Algorithm",
+    "relationship": "related_to",
+    "to_type": "concept",
+    "to_name": "Fog of War (game maps)",
+    "notes": "Flood fill determines which tiles are revealed when fog of war is cleared from a connected region"
+  },
+  {
+    "from_type": "concept",
+    "from_name": "GeoPackage",
+    "relationship": "related_to",
+    "to_type": "concept",
+    "to_name": "Shapefile",
+    "notes": "GeoPackage is the OGC-standard replacement for the legacy Shapefile format"
+  }
+]

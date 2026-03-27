@@ -4,15 +4,16 @@ A structured plan for growing MapVerse from its initial seed into a comprehensiv
 
 ---
 
-## Current State (Seed Release)
+## Current State (Phase 2 Complete)
 
-| Entity Type | Seed Count | Target | Gap |
-|---|---|---|---|
-| Sources (geospatial data) | 30 | 200+ | 170+ |
-| Tools & Libraries | 30 | 250+ | 220+ |
-| Concepts & Techniques | 20 | 150+ | 130+ |
-| Inspiration Gallery | 15 | 100+ | 85+ |
-| **Total** | **95** | **700+** | **605+** |
+| Entity Type | Phase 1 | Phase 2 | Target | Gap |
+|---|---|---|---|---|
+| Sources (geospatial data) | 30 | 100 | 200+ | 100+ |
+| Tools & Libraries | 30 | 100 | 250+ | 150+ |
+| Concepts & Techniques | 20 | 70 | 150+ | 80+ |
+| Inspiration Gallery | 15 | 50 | 100+ | 50+ |
+| Relationships | 0 | 150 | 500+ | 350+ |
+| **Total** | **95** | **320 + 150 rels** | **700+** | **380+** |
 
 ---
 
@@ -42,8 +43,8 @@ Phase 2 will add a `relationships.json` file encoding these connections explicit
 
 ---
 
-## Phase 1: Seed Catalog (Current)
-*Status: Complete*
+## Phase 1: Seed Catalog
+*Status: Complete (2026-03-27)*
 
 Initial seed of verified, high-confidence entries to establish schema quality and coverage breadth.
 
@@ -57,7 +58,8 @@ Initial seed of verified, high-confidence entries to establish schema quality an
 ---
 
 ## Phase 2: Deep Enrichment
-*Target: +70 sources, +70 tools, +50 concepts, +35 inspiration entries*
+*Status: Complete (2026-03-27)*
+*Delivered: +70 sources, +70 tools, +50 concepts, +35 inspiration entries, +150 relationships*
 
 ### 2a. Sources Expansion
 
@@ -494,4 +496,4 @@ This graph enables future features:
 
 ---
 
-*Last updated: 2026-03-27*
+*Last updated: 2026-03-27 (Phase 2 complete)*

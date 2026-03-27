@@ -1,6 +1,6 @@
 # MapVerse
 
-A curated catalog of **everything you need to build maps online** — geospatial data sources, mapping tools and libraries, core cartographic concepts, and inspiration from the world's most notable map projects.
+A curated catalog of **everything you need to build maps online** — 100 geospatial data sources, 100 mapping tools and libraries, 70 cartographic concepts, 50 notable map projects, and 150 cross-entity relationships connecting them all.
 
 This is the raw material for understanding the map-building ecosystem: from raw data acquisition through analysis, rendering, styling, and publishing — for web maps, data journalism, game maps, and beyond.
 
@@ -10,71 +10,91 @@ This is the raw material for understanding the map-building ecosystem: from raw 
 
 ### 🗺 Data Sources (`data/sources.json`)
 
-30 verified geospatial data sources spanning domains like:
+100 verified geospatial data sources spanning domains like:
 
-- **Terrain & Elevation** — USGS National Map, OpenTopography, SRTM, ArcticDEM
-- **Satellite & Aerial Imagery** — NASA Earthdata, Copernicus/Sentinel Hub, OpenAerialMap
-- **Administrative Boundaries** — OpenStreetMap, Natural Earth, GADM, Eurostat GISCO, US Census TIGER/Line
-- **Points of Interest & Geocoding** — GeoNames, Who's On First, OpenAddresses, Overture Maps Foundation
-- **Climate & Weather** — NOAA Climate Data Online, WorldClim
-- **Ocean & Maritime** — GEBCO bathymetry, MarineTraffic AIS
-- **Transportation & Infrastructure** — OpenFlights, Open Infrastructure Map
-- **Historical & Heritage** — David Rumsey Map Collection, Library of Congress Geography & Map Division
-- **Humanitarian** — Humanitarian Data Exchange (HDX)
-- **Energy & Ecology** — Global Power Plant Database, Global Forest Watch, Strava Metro
+- **Terrain & Elevation** — USGS National Map, OpenTopography, SRTM, ArcticDEM, ALOS World 3D, Copernicus GLO-30, REMA, FABDEM, EarthDEM
+- **Satellite & Aerial Imagery** — NASA Earthdata, Copernicus, Sentinel Hub, OpenAerialMap, Google Earth Engine, Microsoft Planetary Computer, USGS EarthExplorer, ESA WorldCover, Planet NICFI, Maxar Open Data
+- **Administrative Boundaries** — OpenStreetMap, Natural Earth, GADM, Eurostat GISCO, US Census TIGER/Line, GeoBoundaries, OSM Boundaries, GAUL
+- **Points of Interest & Geocoding** — GeoNames, Who's On First, OpenAddresses, Overture Maps, OpenCelliD
+- **Climate & Environment** — NOAA, WorldClim, ERA5, Global Surface Water, OpenWeatherMap, OpenAQ, HydroSHEDS, FIRMS
+- **Ocean & Maritime** — GEBCO, MarineTraffic, Global Fishing Watch, Marine Regions, Coral Reef Watch, World Ocean Atlas
+- **Transportation & Infrastructure** — OpenFlights, OpenRailwayMap, Open Infrastructure Map, Transitland, GTFS, OpenSeaMap, OpenCycleMap
+- **Historical & Heritage** — David Rumsey Map Collection, Library of Congress, Old Maps Online, NYPL Map Division, British Library, Perry-Castaneda, Mapire
+- **Urban & Built Environment** — Microsoft Global Building Footprints, Google Open Buildings, Global Human Settlement Layer, Corine Land Cover
+- **Biodiversity & Ecology** — GBIF, eBird, IUCN Red List, Global Forest Watch, Protected Planet, Movebank, OBIS, DIVA-GIS
+- **Socioeconomic & Humanitarian** — HDX, ACLED, WorldPop, Nighttime Lights (VIIRS), Meta Data for Good, GDELT
+- **Real-Time Feeds** — USGS Earthquakes, NOAA Weather API, Windy API, PurpleAir, ADS-B Exchange, Smithsonian Volcanism
 
 Each entry includes: name, URL, status, operator, country, year established, domain, description, scale, data formats, access model, API availability, update frequency, geographic coverage, one-line hook, visual potential, supported map types, adjacent sources, content angles, and confidence level.
 
 ### 🛠 Tools & Libraries (`data/tools.json`)
 
-30 entries across twelve categories:
+100 entries across fifteen categories:
 
 | Category | Count | Description |
 |---|---|---|
-| **Mapping Libraries** | 5 | JavaScript rendering engines for interactive web maps — Leaflet, MapLibre GL JS, OpenLayers, Mapbox GL JS, deck.gl |
-| **GIS & Analysis** | 2 | Desktop and server-side spatial analysis — QGIS, PostGIS |
-| **Data Processing** | 3 | Format conversion, tile generation, simplification — GDAL/OGR, tippecanoe, Mapshaper |
-| **Python Geospatial** | 4 | Python GIS stack — GeoPandas, Folium, Shapely, Rasterio |
-| **3D & Globe** | 2 | 3D visualization — CesiumJS, Kepler.gl |
-| **Map Design & Styling** | 3 | Visual styling tools — Mapbox Studio, CARTO, Felt, Maputnik |
-| **Geocoding & Routing** | 2 | Address lookup and routing — Nominatim, OSRM |
-| **Tile Servers & Infrastructure** | 1 | Self-hosted tile delivery — TileServer GL |
-| **Fantasy & Game Maps** | 3 | World-building tools — Azgaar Fantasy Map Generator, Wonderdraft, Inkarnate |
-| **Storytelling & Narrative** | 3 | Narrative map formats — Mapbox Storytelling Template, StoryMapJS, ArcGIS StoryMaps |
-| **Publishing & Distribution** | 1 | Notebooks and embedding — Observable |
+| **Python Geospatial** | 15 | GeoPandas, Folium, Shapely, Rasterio, pyproj, Fiona, Cartopy, xarray, contextily, geoplot, pydeck, h3-py, OSMnx, rio-cogeo, Plotly |
+| **Mapping Libraries** | 13 | Leaflet, MapLibre GL, OpenLayers, Mapbox GL JS, deck.gl, Google Maps API, ArcGIS SDK, Tangram, Protomaps, HERE, TomTom |
+| **Fantasy & Game Maps** | 11 | Azgaar, Wonderdraft, Inkarnate, Dungeon Fog, Campaign Cartographer, World Anvil, Nortantis, Dungeon Alchemist, FlowScape, Foundry VTT, Dungeon Scrawl |
+| **GIS & Analysis** | 9 | QGIS, PostGIS, ArcGIS Pro, GRASS GIS, SAGA GIS, gvSIG, FME, MapInfo Pro, Maptitude |
+| **Geocoding & Routing** | 9 | Nominatim, OSRM, Pelias, Photon, GraphHopper, Valhalla, OpenRouteService, Radar, What3Words |
+| **R Geospatial** | 7 | sf, tmap, terra, leaflet (R), ggmap, stars, mapsf |
+| **Tile Servers & Infrastructure** | 7 | TileServer GL, Martin, tegola, MapTiler, t-rex, MapProxy, OpenFreeMap |
+| **3D & Globe** | 6 | CesiumJS, Kepler.gl, Resium, iTowns, Google 3D Tiles, Cesium for Unreal |
+| **Procedural Generation** | 6 | Mapgen4, FastNoiseLite, libnoise, Wave Function Collapse, Houdini, Gaea |
+| **No-Code & Spreadsheet Maps** | 5 | Datawrapper, Flourish, Atlist, BatchGeo, Maptive |
+| **Map Design & Styling** | 4 | Mapbox Studio, CARTO, Felt, Maputnik |
+| **Data Processing** | 3 | GDAL/OGR, tippecanoe, Mapshaper |
+| **Storytelling & Narrative** | 3 | Mapbox Storytelling, StoryMapJS, ArcGIS StoryMaps |
+| **Publishing & Distribution** | 1 | Observable |
+| **AI/ML Geospatial** | 1 | Segment Geospatial (samgeo) |
 
 Each entry includes: name, URL, category, type, language/platform, license, status, maturity, description, best-for use case, limitations, learning curve, composability, API/CLI availability, notable integrations, supported map types, visual quality, customization depth, example gallery URL, and confidence level.
 
 ### 📚 Concepts & Techniques (`data/concepts.json`)
 
-20 entries covering the knowledge layer of map-making:
+70 entries covering the knowledge layer of map-making:
 
-| Category | Concepts |
-|---|---|
-| **Data Formats** | GeoJSON, Vector Tiles, PMTiles |
-| **Projections** | Web Mercator Projection |
-| **Map Types** | Choropleth Map, Heat Maps, Dot Density Maps, Isochrone Maps, Hexbin Aggregation |
-| **Design Principles** | Map Generalization, Label Placement |
-| **Interaction Patterns** | Scrollytelling, Progressive Disclosure (zoom-based) |
-| **Algorithms** | Tile Pyramid, Spatial Indexing (R-tree), Douglas-Peucker Simplification, Geocoding |
-| **Standards** | OGC Web Map Service (WMS), Coordinate Reference Systems |
-| **Game Map Concepts** | Fog of War |
+| Category | Count | Concepts |
+|---|---|---|
+| **Data Formats** | 12 | GeoJSON, Vector Tiles, PMTiles, TopoJSON, Shapefile, GeoPackage, COG, FlatGeobuf, MBTiles, KML/KMZ, WKT/WKB, GeoParquet |
+| **Map Types** | 12 | Choropleth, Heat Maps, Dot Density, Isochrone, Hexbin, Proportional Symbol, Flow Map, Cartogram, Bivariate Choropleth, 3D Extrusion, Terrain/Hillshade, Topographic |
+| **Algorithms** | 12 | Tile Pyramid, Spatial Indexing, Douglas-Peucker, Geocoding, A* Pathfinding, Dijkstra's, Delaunay Triangulation, Voronoi Diagrams, Perlin Noise, Marching Squares, Flood Fill, Bresenham's Line |
+| **Projections** | 10 | Web Mercator, Mercator, Robinson, Winkel Tripel, Mollweide, Equal Earth, Albers, Lambert Conformal, Azimuthal Equidistant, Interrupted Goode's Homolosine |
+| **Game Map Concepts** | 10 | Fog of War, Minimap, Waypoint Systems, Fast Travel, Level Streaming, Procedural Terrain Generation, Biome Distribution, NavMesh, Spatial Partitioning, Hex Grid Maps |
+| **Standards** | 10 | WMS, CRS, WFS, WMTS, SLD, MVT Spec, Style JSON Spec, STAC, OGC 3D Tiles, GeoPackage Standard |
+| **Design Principles** | 2 | Map Generalization, Label Placement |
+| **Interaction Patterns** | 2 | Scrollytelling, Progressive Disclosure |
 
 Each entry includes: name, category, description, why it matters, key tools, learning resources, related concepts, difficulty, and confidence level.
 
 ### ✨ Inspiration Gallery (`data/inspiration.json`)
 
-15 notable map projects across six categories:
+50 notable map projects across seven categories:
 
-| Category | Examples |
-|---|---|
-| **Real-Time Tracking** | Strava Global Heatmap, FlightRadar24 |
-| **Art & Creative** | Radio Garden, 8-Bit Cities (Stamen) |
-| **Scientific** | Google Earth Timelapse, Windy.com, Light Pollution Map |
-| **Data Journalism** | NUKEMAP, The Pudding Maps, Submarine Cable Map, CARTO Gallery, Mapbox Storytelling Demos |
-| **Community/Crowd** | McBroken, OpenPianosMap, Hoodmaps |
+| Category | Count | Examples |
+|---|---|---|
+| **Data Journalism** | 14 | NYT COVID Tracker, Washington Post "2°C", Reuters Climate, ProPublica "Losing Ground", Bloomberg CityLab, Guardian Migration Maps, FiveThirtyEight Elections, LA Times Earthquakes |
+| **Real-Time Tracking** | 9 | Strava Heatmap, FlightRadar24, Windy.com, Ventusky, ADS-B Exchange, VesselFinder, Global Fishing Watch, USGS Earthquakes, OpenSeaMap |
+| **Art & Creative** | 7 | Radio Garden, 8-Bit Cities, Light Pollution Map, Map Stack, Wind Map, Earth (nullschool), Racial Dot Map |
+| **Game Interface** | 7 | Elden Ring, Hollow Knight, The Witcher 3, Red Dead Redemption 2, Zelda: Breath of the Wild, Disco Elysium, Civilization VI |
+| **Community/Crowd** | 5 | McBroken, OpenPianosMap, Hoodmaps, Wheelmap.org, iNaturalist |
+| **Award Winner** | 5 | Kenneth Field, National Geographic Atlas, NACIS Atlas of Design, The True Size Of, Esri "Redlining Makes Us Sick" |
+| **Scientific** | 3 | Google Earth Timelapse, NUKEMAP, Submarine Cable Map |
 
 Each entry includes: name, URL, creator, year, category, description, tools used, data sources used, why notable, visual potential, and confidence level.
+
+### 🔗 Relationship Graph (`data/relationships.json`)
+
+150 cross-entity connections linking sources, tools, concepts, and inspiration:
+
+| Relationship Type | Count | Example |
+|---|---|---|
+| **tool → implements → concept** | 43 | tippecanoe → implements → Tile Pyramid |
+| **concept → related_to → concept** | 39 | Vector Tiles → related_to → PMTiles |
+| **source → pairs_with → tool** | 37 | OpenStreetMap → pairs_with → MapLibre GL JS |
+| **inspiration → built_with → tool** | 17 | NYT COVID Tracker → built_with → Mapbox GL JS |
+| **inspiration → uses → source** | 14 | Windy.com → uses → ERA5 (ECMWF Reanalysis) |
 
 ---
 
@@ -170,16 +190,29 @@ All datasets are available as JSON (primary) and CSV (flat export).
 }
 ```
 
+### Relationship Schema
+
+```json
+{
+  "from_type": "source",
+  "from_name": "OpenStreetMap",
+  "relationship": "pairs_with",
+  "to_type": "tool",
+  "to_name": "MapLibre GL JS",
+  "notes": "OSM vector tiles are the most common deployment target for MapLibre GL JS"
+}
+```
+
 ---
 
 ## Google Sheets
 
 Live versions maintained in Google Sheets for browsing and filtering:
 
-- [MapVerse Sources Catalog](#) — 30 entries, 20 columns *(link pending)*
-- [MapVerse Tools Catalog](#) — 30 entries, 20 columns *(link pending)*
-- [MapVerse Concepts Catalog](#) — 20 entries, 9 columns *(link pending)*
-- [MapVerse Inspiration Gallery](#) — 15 entries, 10 columns *(link pending)*
+- [MapVerse Sources Catalog](#) — 100 entries, 20 columns *(link pending)*
+- [MapVerse Tools Catalog](#) — 100 entries, 20 columns *(link pending)*
+- [MapVerse Concepts Catalog](#) — 70 entries, 9 columns *(link pending)*
+- [MapVerse Inspiration Gallery](#) — 50 entries, 11 columns *(link pending)*
 
 ---
 
@@ -187,16 +220,19 @@ Live versions maintained in Google Sheets for browsing and filtering:
 
 | Metric | Value |
 |---|---|
-| Total sources cataloged | 30 |
-| Total tools cataloged | 30 |
-| Total concepts cataloged | 20 |
-| Total inspiration entries | 15 |
-| Combined entries | 95 |
-| Sources with free/open access | 28 (93%) |
-| Tools that are open source | 22 (73%) |
-| Tool categories covered | 12 |
-| Geographic domains covered | 14+ |
-| Source confidence: High | 28 (93%) |
+| Total sources cataloged | 100 |
+| Total tools cataloged | 100 |
+| Total concepts cataloged | 70 |
+| Total inspiration entries | 50 |
+| Total relationships | 150 |
+| Combined entities | 320 |
+| Source domains covered | 19 |
+| Tool categories covered | 15 |
+| Tools that are open source | 65 (65%) |
+| Tools actively maintained | 99 (99%) |
+| Concept categories | 8 |
+| Inspiration categories | 7 |
+| Relationship types | 5 |
 
 ---
 
@@ -208,6 +244,7 @@ Live versions maintained in Google Sheets for browsing and filtering:
 - **Education** — Explore the mapping ecosystem with structured entries covering difficulty levels, learning resources, and concept relationships
 - **Game development** — Discover fantasy map tools, procedural generation concepts, and game map interaction patterns
 - **Data journalism** — Find the right combination of sources, tools, and narrative formats for location-based stories
+- **Relationship discovery** — Follow the graph to find "tools that work with this source" or "concepts this tool teaches"
 
 ---
 

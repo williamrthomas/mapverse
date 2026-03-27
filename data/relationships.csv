@@ -1,0 +1,151 @@
+from_type,from_name,relationship,to_type,to_name,notes
+source,OpenStreetMap,pairs_with,tool,MapLibre GL JS,OSM vector tiles are the most common deployment target for MapLibre GL JS
+source,OpenStreetMap,pairs_with,tool,Leaflet,Leaflet with OSM raster tiles is the simplest way to add an interactive map to any website
+source,OpenStreetMap,pairs_with,tool,OSRM (Open Source Routing Machine),OSRM uses OSM road network data as its primary routing graph
+source,OpenStreetMap,pairs_with,tool,Nominatim,Nominatim is the default geocoder built on OSM data
+source,OpenStreetMap,pairs_with,tool,OSMnx,osmnx downloads and analyzes OSM street networks as NetworkX graphs
+source,OpenStreetMap,pairs_with,tool,tippecanoe,tippecanoe converts OSM GeoJSON extracts into optimized vector tile sets
+source,OpenStreetMap,pairs_with,tool,Mapbox Studio,Mapbox Studio uses OSM as the foundation for its default map styles
+source,OpenStreetMap,pairs_with,tool,QGIS,QGIS can load OSM data directly via QuickOSM plugin for spatial analysis
+source,Natural Earth Data,pairs_with,tool,QGIS,Natural Earth shapefiles are a go-to basemap layer in QGIS projects
+source,Natural Earth Data,pairs_with,tool,Cartopy,"Cartopy bundles Natural Earth features as default coastlines, borders, and rivers"
+source,Natural Earth Data,pairs_with,tool,Mapshaper,Mapshaper is commonly used to simplify Natural Earth polygons for web use
+source,NASA Earthdata,pairs_with,tool,Rasterio,Rasterio reads NASA GeoTIFF raster products for Python-based analysis
+source,NASA Earthdata,pairs_with,tool,Google Earth Engine Data Catalog,NASA datasets are a major component of the Earth Engine data catalog
+source,USGS National Map,pairs_with,tool,GDAL/OGR,GDAL is the standard tool for converting USGS elevation and imagery downloads
+source,GEBCO (General Bathymetric Chart of the Oceans),pairs_with,tool,CesiumJS,CesiumJS can render GEBCO bathymetry as 3D ocean floor terrain
+source,US Census TIGER/Line,pairs_with,tool,GeoPandas,GeoPandas reads Census TIGER shapefiles for demographic choropleth mapping
+source,US Census TIGER/Line,pairs_with,tool,Plotly (geographic traces),Plotly choropleth_mapbox uses TIGER geometries for US county/state maps
+source,NOAA Climate Data Online,pairs_with,tool,Folium,Folium is commonly used to plot NOAA weather station data on interactive maps
+source,OpenTopography,pairs_with,tool,Rasterio,Rasterio processes OpenTopography LiDAR-derived DEMs for terrain analysis
+source,Copernicus Open Access Hub,pairs_with,tool,xarray,xarray with rioxarray reads Copernicus Sentinel NetCDF products for climate analysis
+source,Overture Maps Foundation,pairs_with,tool,deck.gl,deck.gl renders massive Overture building footprint and POI datasets via GPU
+source,David Rumsey Map Collection,pairs_with,tool,Leaflet,Leaflet is used to display georeferenced historical maps from the Rumsey collection
+source,SRTM (Shuttle Radar Topography Mission),pairs_with,tool,GDAL/OGR,GDAL converts SRTM HGT elevation tiles into GeoTIFF for hillshade rendering
+source,Global Forest Watch,pairs_with,tool,Mapbox GL JS,Global Forest Watch uses Mapbox GL JS for its interactive deforestation dashboard
+source,Sentinel Hub,pairs_with,tool,Rasterio,Rasterio processes Sentinel satellite imagery bands for custom visualizations
+source,ArcticDEM,pairs_with,tool,CesiumJS,CesiumJS renders ArcticDEM as 3D terrain for polar visualization
+source,ERA5 (ECMWF Reanalysis v5),pairs_with,tool,xarray,xarray is the standard Python tool for reading ERA5 NetCDF climate reanalysis data
+source,GBIF (Global Biodiversity Information Facility),pairs_with,tool,GeoPandas,GeoPandas maps GBIF species occurrence records as point distributions
+source,Google Earth Engine Data Catalog,pairs_with,tool,Folium,geemap exports Earth Engine results to Folium for interactive web maps
+source,Microsoft Planetary Computer,pairs_with,tool,xarray,Planetary Computer's STAC catalog integrates with xarray for cloud-native raster analysis
+source,GTFS (General Transit Feed Specification),pairs_with,tool,Kepler.gl,Kepler.gl visualizes GTFS transit routes and stop patterns on WebGL maps
+source,Global Human Settlement Layer (GHSL),pairs_with,tool,QGIS,QGIS loads GHSL raster grids for urban growth and population density analysis
+source,OpenRailwayMap,pairs_with,tool,OpenLayers,OpenRailwayMap renders its railway data overlay using OpenLayers
+source,HydroSHEDS,pairs_with,tool,QGIS,QGIS uses HydroSHEDS basin boundaries for watershed delineation analysis
+source,Microsoft Global Building Footprints,pairs_with,tool,tippecanoe,tippecanoe converts Microsoft's 1.8B building footprints GeoJSON into servable tiles
+source,ACLED (Armed Conflict Location & Event Data),pairs_with,tool,Kepler.gl,Kepler.gl maps ACLED conflict event points with temporal animation
+source,WorldPop,pairs_with,tool,QGIS,QGIS loads WorldPop raster grids for population distribution analysis
+tool,tippecanoe,implements,concept,Tile Pyramid,tippecanoe generates multi-zoom tile pyramids from flat GeoJSON input
+tool,tippecanoe,implements,concept,Vector Tiles,tippecanoe is the reference tool for creating Mapbox Vector Tiles
+tool,MapLibre GL JS,implements,concept,Vector Tiles,MapLibre renders vector tiles with WebGL using the Mapbox Style specification
+tool,MapLibre GL JS,implements,concept,Mapbox Style Specification (Style JSON),MapLibre GL JS implements the full Mapbox Style JSON spec for map rendering
+tool,Mapshaper,implements,concept,Douglas-Peucker Simplification,Mapshaper uses Douglas-Peucker and Visvalingam simplification to reduce polygon complexity
+tool,Mapshaper,implements,concept,TopoJSON,Mapshaper is the primary tool for converting between GeoJSON and TopoJSON
+tool,GeoPandas,implements,concept,GeoJSON,GeoPandas reads and writes GeoJSON as its primary interchange format
+tool,GeoPandas,implements,concept,Shapefile,GeoPandas reads Shapefiles via Fiona as its most common vector input format
+tool,PostGIS,implements,concept,Spatial Indexing (R-tree),PostGIS uses GiST R-tree indexes for fast spatial queries
+tool,Nominatim,implements,concept,Geocoding,Nominatim is the reference open-source implementation of forward and reverse geocoding
+tool,OSRM (Open Source Routing Machine),implements,concept,A* Pathfinding,OSRM uses contraction hierarchies (building on A* principles) for fastest-path routing
+tool,OSRM (Open Source Routing Machine),implements,concept,Dijkstra's Algorithm,OSRM's core routing uses Dijkstra-based shortest path computation
+tool,Leaflet,implements,concept,Progressive Disclosure (zoom-based),Leaflet's marker clustering plugin is a classic example of zoom-based progressive disclosure
+tool,CesiumJS,implements,concept,OGC 3D Tiles,CesiumJS is the reference renderer for OGC 3D Tiles specification
+tool,CesiumJS,implements,concept,Coordinate Reference Systems,"CesiumJS handles WGS84, ECEF, and multiple CRS conversions for 3D globe rendering"
+tool,deck.gl,implements,concept,Hexbin Aggregation,deck.gl's HexagonLayer implements GPU-accelerated hexbin aggregation
+tool,deck.gl,implements,concept,Heat Maps,deck.gl's HeatmapLayer renders density-based heat maps with GPU acceleration
+tool,Kepler.gl,implements,concept,Heat Maps,Kepler.gl offers built-in heat map rendering with time-based animation
+tool,GDAL/OGR,implements,concept,Cloud-Optimized GeoTIFF (COG),GDAL creates and reads Cloud-Optimized GeoTIFFs with its COG driver
+tool,GDAL/OGR,implements,concept,GeoPackage,GDAL reads and writes OGC GeoPackage as a modern alternative to Shapefiles
+tool,Rasterio,implements,concept,Cloud-Optimized GeoTIFF (COG),Rasterio with rio-cogeo creates and validates Cloud-Optimized GeoTIFFs
+tool,Folium,implements,concept,Choropleth Map,Folium's choropleth method creates colored polygon maps from GeoJSON + data
+tool,Mapbox Studio,implements,concept,Mapbox Style Specification (Style JSON),Mapbox Studio is the visual editor for creating Mapbox Style JSON documents
+tool,Maputnik,implements,concept,Mapbox Style Specification (Style JSON),Maputnik is the open-source visual editor for Mapbox Style JSON
+tool,QGIS,implements,concept,Styled Layer Descriptor (SLD),QGIS exports map styles as OGC SLD for interoperability with GeoServer
+tool,TileServer GL,implements,concept,MBTiles,TileServer GL serves MBTiles archives as vector or raster tile endpoints
+tool,TileServer GL,implements,concept,Mapbox Vector Tile Specification,TileServer GL serves MVT tiles conforming to the Mapbox Vector Tile spec
+tool,pyproj,implements,concept,Coordinate Reference Systems,"pyproj is the Python wrapper for PROJ, the definitive CRS transformation library"
+tool,Cartopy,implements,concept,Mercator Projection,Cartopy provides Mercator and dozens of other map projections via PROJ
+tool,h3-py,implements,concept,Hexbin Aggregation,H3 implements Uber's hierarchical hexagonal spatial index for aggregation
+tool,Azgaar Fantasy Map Generator,implements,concept,Voronoi Diagrams,Azgaar uses Voronoi tessellation to generate fantasy world political boundaries
+tool,Azgaar Fantasy Map Generator,implements,concept,Procedural Terrain Generation,"Azgaar procedurally generates heightmaps, rivers, and biomes for fantasy worlds"
+tool,Azgaar Fantasy Map Generator,implements,concept,Biome Distribution (Whittaker Diagram),Azgaar assigns biomes based on temperature and precipitation using Whittaker classification
+tool,Wonderdraft,implements,concept,Terrain/Hillshade Map,Wonderdraft renders terrain with hillshade-style elevation visualization
+tool,FastNoiseLite,implements,concept,Perlin Noise,"FastNoiseLite implements Perlin, Simplex, and cellular noise for terrain generation"
+tool,Mapgen4,implements,concept,Voronoi Diagrams,Mapgen4 uses Voronoi polygons as the foundation for procedural terrain patches
+tool,Mapgen4,implements,concept,Delaunay Triangulation,Mapgen4 builds Delaunay meshes to interpolate elevation between Voronoi seed points
+tool,Protomaps,implements,concept,PMTiles,"Protomaps created the PMTiles format for serverless, single-file tile archives"
+tool,Datawrapper,implements,concept,Choropleth Map,Datawrapper makes it easy to create publication-quality choropleth maps from CSV data
+tool,Flourish,implements,concept,Flow Map,Flourish includes templates for animated origin-destination flow maps
+tool,Segment Geospatial (samgeo),implements,concept,Heat Maps,Segment Geospatial uses SAM to identify features in satellite imagery for spatial analysis
+tool,Foundry Virtual Tabletop,implements,concept,Fog of War (game maps),Foundry VTT implements dynamic fog of war that reveals as tokens explore
+tool,Foundry Virtual Tabletop,implements,concept,Hex Grid Maps,Foundry VTT supports hex grid overlays for tactical RPG map play
+inspiration,Strava Global Heatmap,built_with,tool,deck.gl,Custom WebGL rendering with GPU aggregation similar to deck.gl's HeatmapLayer
+inspiration,Radio Garden,built_with,tool,Leaflet,Radio Garden uses a globe-like Leaflet interface for station browsing
+inspiration,Google Earth Timelapse,built_with,tool,Google Earth Engine Data Catalog,Built on Google Earth Engine's petabyte-scale satellite imagery processing
+inspiration,FlightRadar24,built_with,tool,Leaflet,FlightRadar24 renders aircraft positions on a Leaflet-based map
+inspiration,Windy.com,built_with,tool,Leaflet,Windy.com uses a customized Leaflet map as its base rendering layer
+inspiration,NUKEMAP,built_with,tool,Leaflet,NUKEMAP uses Leaflet with custom circle overlays for blast radius visualization
+inspiration,Submarine Cable Map (TeleGeography),built_with,tool,Mapbox GL JS,The cable map uses Mapbox GL JS for smooth vector rendering of undersea routes
+inspiration,McBroken,built_with,tool,Mapbox GL JS,McBroken displays ice cream machine status using Mapbox GL JS markers
+inspiration,NYT COVID-19 Tracker Map,built_with,tool,Mapbox GL JS,NYT's COVID maps used Mapbox GL JS for county-level choropleth rendering
+inspiration,Ventusky,built_with,tool,OpenLayers,Ventusky uses OpenLayers with custom WebGL particle rendering for weather
+inspiration,Wind Map (hint.fm/wind),built_with,tool,deck.gl,The Wind Map uses canvas-based particle animation inspired by GPU techniques
+inspiration,Earth — Global Weather Globe (earth.nullschool.net),built_with,tool,deck.gl,earth.nullschool.net uses a custom WebGL globe renderer for weather animation
+inspiration,The Racial Dot Map,built_with,tool,Mapbox GL JS,The Racial Dot Map uses vector tiles for rendering billions of census dots
+inspiration,Global Fishing Watch,built_with,tool,deck.gl,Global Fishing Watch uses deck.gl for GPU-rendered vessel track visualization
+inspiration,The True Size Of,built_with,tool,Leaflet,The True Size Of uses Leaflet with Mercator projection to drag country outlines
+inspiration,NACIS Atlas of Design,built_with,tool,QGIS,Many Atlas of Design entries are produced in QGIS with custom cartographic styling
+inspiration,Civilization VI — Procedural Hex World and Fog of War,built_with,tool,Foundry Virtual Tabletop,Civ VI implements hex grid maps with procedural terrain and fog of war — concepts shared by Foundry VTT
+inspiration,Strava Global Heatmap,uses,source,Strava Metro,Built from Strava Metro's aggregated GPS activity data
+inspiration,FlightRadar24,uses,source,ADS-B Exchange,FlightRadar24 receives ADS-B transponder data from aircraft
+inspiration,Windy.com,uses,source,ERA5 (ECMWF Reanalysis v5),Windy.com displays ECMWF weather model forecast data
+inspiration,Google Earth Timelapse,uses,source,NASA Earthdata,Timelapse composites Landsat and Sentinel satellite imagery
+inspiration,Light Pollution Map,uses,source,Nighttime Lights (VIIRS/DMSP),Light pollution visualization uses VIIRS nighttime satellite radiance data
+inspiration,Ventusky,uses,source,ERA5 (ECMWF Reanalysis v5),"Ventusky visualizes ECMWF, GFS, and other weather model outputs"
+inspiration,Global Fishing Watch,uses,source,MarineTraffic,Uses AIS vessel tracking data to identify fishing activity patterns
+inspiration,USGS Earthquake Hazards Program — Latest Earthquakes Map,uses,source,USGS National Map,Real-time earthquake feed from USGS seismic monitoring network
+inspiration,iNaturalist Explore Map,uses,source,GBIF (Global Biodiversity Information Facility),iNaturalist contributes observations to GBIF and uses its taxonomic backbone
+inspiration,OpenSeaMap,uses,source,OpenStreetMap,OpenSeaMap overlays nautical data on OpenStreetMap base tiles
+inspiration,The Pudding Maps,uses,source,US Census TIGER/Line,Many Pudding data stories use Census geographic boundaries
+inspiration,NYT COVID-19 Tracker Map,uses,source,US Census TIGER/Line,NYT used Census county boundaries for COVID case rate choropleth
+inspiration,The Racial Dot Map,uses,source,US Census TIGER/Line,Each dot represents one person from US Census block-level data
+inspiration,Hoodmaps,uses,source,OpenStreetMap,Hoodmaps uses OSM as its base layer for crowdsourced neighborhood labels
+concept,Vector Tiles,related_to,concept,Tile Pyramid,Vector tiles are organized in a tile pyramid structure across zoom levels
+concept,Vector Tiles,related_to,concept,PMTiles,PMTiles is a single-file archive format for storing and serving vector tiles
+concept,Vector Tiles,related_to,concept,MBTiles,MBTiles is an SQLite container for vector (or raster) tile pyramids
+concept,Vector Tiles,related_to,concept,Mapbox Vector Tile Specification,The Mapbox Vector Tile spec defines the binary encoding for vector tiles
+concept,GeoJSON,related_to,concept,TopoJSON,TopoJSON extends GeoJSON by encoding topology to eliminate redundant arcs
+concept,GeoJSON,related_to,concept,Shapefile,GeoJSON has largely replaced Shapefiles for web-based geospatial interchange
+concept,GeoJSON,related_to,concept,GeoParquet,GeoParquet brings columnar performance to GeoJSON-like geospatial data
+concept,Choropleth Map,related_to,concept,Bivariate Choropleth,Bivariate choropleth extends standard choropleth by encoding two variables simultaneously
+concept,Choropleth Map,related_to,concept,Proportional Symbol Map,"Both are thematic map types — choropleth for areas, proportional symbol for points"
+concept,Choropleth Map,related_to,concept,Cartogram,Cartograms distort choropleth geography to make area proportional to the data value
+concept,Heat Maps,related_to,concept,Hexbin Aggregation,Both aggregate point data into area-based density representations
+concept,Heat Maps,related_to,concept,Dot Density Maps,Dot density shows individual points; heat maps blur them into continuous surfaces
+concept,Coordinate Reference Systems,related_to,concept,Web Mercator Projection,Web Mercator (EPSG:3857) is the default CRS for web mapping
+concept,Coordinate Reference Systems,related_to,concept,Mercator Projection,The original Mercator is the cartographic basis for Web Mercator
+concept,Web Mercator Projection,related_to,concept,Mercator Projection,Web Mercator is a simplified version of the original Mercator for web tile grids
+concept,Mercator Projection,related_to,concept,Robinson Projection,Robinson is a common alternative to Mercator for world maps with less polar distortion
+concept,Mercator Projection,related_to,concept,Equal Earth Projection,Equal Earth preserves area — the key property Mercator sacrifices
+concept,Douglas-Peucker Simplification,related_to,concept,Map Generalization,Douglas-Peucker is the most common algorithm for implementing map generalization
+concept,Spatial Indexing (R-tree),related_to,concept,Spatial Partitioning (BSP Trees / Quadtrees),"Both are spatial data structures — R-trees for querying, BSP/quadtrees for partitioning"
+concept,A* Pathfinding,related_to,concept,Dijkstra's Algorithm,A* extends Dijkstra's algorithm with a heuristic function for faster goal-directed search
+concept,Dijkstra's Algorithm,related_to,concept,Navigation Mesh (NavMesh),NavMesh pathfinding uses Dijkstra or A* on a polygon graph rather than a grid
+concept,Voronoi Diagrams,related_to,concept,Delaunay Triangulation,Voronoi and Delaunay are dual graphs — every Delaunay mesh has a corresponding Voronoi
+concept,Perlin Noise,related_to,concept,Procedural Terrain Generation,Perlin noise is the foundation algorithm for most procedural terrain generators
+concept,Fog of War (game maps),related_to,concept,Minimap,Minimaps often show fog of war state — revealed vs unexplored territory
+concept,Fog of War (game maps),related_to,concept,Progressive Disclosure (zoom-based),"Both concepts control information revelation — fog of war by exploration, progressive disclosure by zoom"
+concept,Fast Travel,related_to,concept,Waypoint Systems,Fast travel typically teleports between discovered waypoints
+concept,Level Streaming,related_to,concept,Tile Pyramid,"Both load data on demand by spatial region — level streaming for 3D worlds, tile pyramids for maps"
+concept,Hex Grid Maps,related_to,concept,Biome Distribution (Whittaker Diagram),Strategy games use hex grids with biome assignment based on climate parameters
+concept,Cloud-Optimized GeoTIFF (COG),related_to,concept,STAC (SpatioTemporal Asset Catalog),STAC catalogs typically reference COGs as the default cloud-native raster format
+concept,FlatGeobuf,related_to,concept,GeoJSON,FlatGeobuf is a binary-encoded alternative to GeoJSON optimized for streaming and spatial filtering
+concept,OGC Web Map Service (WMS),related_to,concept,OGC Web Feature Service (WFS),WMS serves rendered map images; WFS serves raw vector features — complementary OGC standards
+concept,OGC Web Map Service (WMS),related_to,concept,OGC Web Map Tile Service (WMTS),WMTS is the tiled version of WMS — pre-rendered image tiles instead of dynamic rendering
+concept,Mapbox Style Specification (Style JSON),related_to,concept,Styled Layer Descriptor (SLD),"Both are map styling specifications — Style JSON for web vector tiles, SLD for OGC WMS/WFS"
+concept,Terrain/Hillshade Map,related_to,concept,3D Extrusion Map,"Both visualize elevation — hillshade as shaded relief, 3D extrusion as raised geometry"
+concept,Terrain/Hillshade Map,related_to,concept,Topographic Map,Topographic maps use contour lines; hillshade adds visual depth through shadow simulation
+concept,Scrollytelling,related_to,concept,Flow Map,Scrollytelling maps often animate flow patterns as the reader scrolls through chapters
+concept,Marching Squares (contour generation),related_to,concept,Topographic Map,Marching squares generates the contour lines that define topographic maps
+concept,Flood Fill Algorithm,related_to,concept,Fog of War (game maps),Flood fill determines which tiles are revealed when fog of war is cleared from a connected region
+concept,GeoPackage,related_to,concept,Shapefile,GeoPackage is the OGC-standard replacement for the legacy Shapefile format
